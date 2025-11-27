@@ -1,0 +1,46 @@
+QueryGene,UniProtID,EntryName,ProteinName,GeneNames
+AR,P10275,ANDR_HUMAN,Androgen receptor,AR
+ESR1,P03372,ESR1_HUMAN,Estrogen receptor,ESR1
+ESR2,Q92731,ESR2_HUMAN,Estrogen receptor beta,ESR2
+NR3C1,P04150,GCR_HUMAN,Glucocorticoid receptor,NR3C1
+NR3C2,P08235,MCR_HUMAN,Mineralocorticoid receptor,NR3C2
+PGR,P06401,PRGR_HUMAN,Progesterone receptor,PGR
+PPARA,Q07869,PPARA_HUMAN,Peroxisome proliferator-activated receptor alpha,PPARA
+PPARG,P37231,PPARG_HUMAN,Peroxisome proliferator-activated receptor gamma,PPARG
+PPARD,Q03181,PPARD_HUMAN,Peroxisome proliferator-activated receptor delta,PPARD
+RXRA,P19793,RXRA_HUMAN,Retinoic acid receptor RXR-alpha,RXRA
+RXRB,P28702,RXRB_HUMAN,Retinoic acid receptor RXR-beta,RXRB
+RXRG,P48443,RXRG_HUMAN,Retinoic acid receptor RXR-gamma,RXRG
+THRA,P10827,THA_HUMAN,Thyroid hormone receptor alpha,THRA
+THRB,P10828,THB_HUMAN,Thyroid hormone receptor beta,THRB
+RARA,P10276,RARA_HUMAN,Retinoic acid receptor alpha,RARA
+RARB,P10826,RARB_HUMAN,Retinoic acid receptor beta,RARB
+RARG,P13631,RARG_HUMAN,Retinoic acid receptor gamma,RARG
+VDR,P11473,VDR_HUMAN,Vitamin D3 receptor,VDR
+NR1H4,Q96RI1,NR1H4_HUMAN,Bile acid receptor,NR1H4
+LXRA,Q13133,NR1H3_HUMAN,Oxysterols receptor LXR-alpha,NR1H3
+LXRB,P55055,NR1H2_HUMAN,Oxysterols receptor LXR-beta,NR1H2
+RORA,P35398,RORA_HUMAN,Nuclear receptor ROR-alpha,RORA
+RORB,Q92753,RORB_HUMAN,Nuclear receptor ROR-beta,RORB
+RORC,P51449,RORG_HUMAN,Nuclear receptor ROR-gamma,RORC
+NR1D1,P20393,NR1D1_HUMAN,Nuclear receptor subfamily 1 group D member 1,NR1D1
+NR1D2,Q14995,NR1D2_HUMAN,Nuclear receptor subfamily 1 group D member 2,NR1D2
+NR4A1,P22736,NR4A1_HUMAN,Nuclear receptor subfamily 4immunitygroup A member 1,NR4A1
+NR4A2,P43354,NR4A2_HUMAN,Nuclear receptor subfamily 4 group A member 2,NR4A2
+NR4A3,Q92570,NR4A3_HUMAN,Nuclear receptor subfamily 4 group A member 3,NR4A3
+HNF4A,P41235,HNF4A_HUMAN,Hepatocyte nuclear factor 4-alpha,HNF4A
+HNF4G,Q14541,HNF4G_HUMAN,Hepatocyte nuclear factor 4-gamma,HNF4G
+NR2C1,P13056,NR2C1_HUMAN,Nuclear receptor subfamily 2 group C member 1,NR2C1
+NR2C2,P49116,NR2C2_HUMAN,Nuclear receptor subfamily 2 group C member 2,NR2C2
+NR2E1,Q9Y466,NR2E1_HUMAN,Nuclear receptor subfamily 2 group E member 1,NR2E1
+NR2E3,Q9Y5X4,NR2E3_HUMAN,Photoreceptor-specific nuclear receptor,NR2E3
+NR2F1,P10589,COT1_HUMAN,COUP transcription factor 1,NR2F1
+NR2F2,P24468,COT2_HUMAN,COUP transcription factor 2,NR2F2
+NR2F6,P10588,NR2F6_HUMAN,Nuclear receptor subfamily 2 group F member 6,NR2F6
+NR1I2,O75469,NR1I2_HUMAN,Nuclear receptor subfamily 1 group I member 2,NR1I2
+NR1I3,Q14994,NR1I3_HUMAN,Nuclear receptor subfamily 1 group I member 3,NR1I3
+NR5A1,Q13285,STF1_HUMAN,Steroidogenic factor 1,NR5A1
+NR5A2,O00482,NR5A2_HUMAN,Nuclear receptor subfamily 5 group A member 2,NR5A2
+NR6A1,Q15406,NR6A1_HUMAN,Nuclear receptor subfamily 6 group A member 1,NR6A1
+NR0B1,P51843,NR0B1_HUMAN,Nuclear receptor subfamily 0 group B member 1,NR0B1
+NR0B2,Q15466,NR0B2_HUMAN,Nuclear receptor subfamily 0 group B member 2,NR0B2

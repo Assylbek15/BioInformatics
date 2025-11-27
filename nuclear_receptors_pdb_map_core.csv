@@ -1,0 +1,1872 @@
+UniProtID,PDB_ID,Method,Resolution,QueryGene,ProteinName
+P10275,1E3G,X-ray,2.40 A,AR,Androgen receptor
+P10275,1GS4,X-ray,1.95 A,AR,Androgen receptor
+P10275,1T5Z,X-ray,2.30 A,AR,Androgen receptor
+P10275,1T63,X-ray,2.07 A,AR,Androgen receptor
+P10275,1T65,X-ray,1.66 A,AR,Androgen receptor
+P10275,1XJ7,X-ray,2.70 A,AR,Androgen receptor
+P10275,1XOW,X-ray,1.80 A,AR,Androgen receptor
+P10275,1XQ3,X-ray,2.25 A,AR,Androgen receptor
+P10275,1Z95,X-ray,1.80 A,AR,Androgen receptor
+P10275,2AM9,X-ray,1.64 A,AR,Androgen receptor
+P10275,2AMA,X-ray,1.90 A,AR,Androgen receptor
+P10275,2AMB,X-ray,1.75 A,AR,Androgen receptor
+P10275,2AO6,X-ray,1.89 A,AR,Androgen receptor
+P10275,2AX6,X-ray,1.50 A,AR,Androgen receptor
+P10275,2AX7,X-ray,1.90 A,AR,Androgen receptor
+P10275,2AX8,X-ray,1.70 A,AR,Androgen receptor
+P10275,2AX9,X-ray,1.65 A,AR,Androgen receptor
+P10275,2AXA,X-ray,1.80 A,AR,Androgen receptor
+P10275,2HVC,X-ray,2.10 A,AR,Androgen receptor
+P10275,2OZ7,X-ray,1.80 A,AR,Androgen receptor
+P10275,2PIO,X-ray,2.03 A,AR,Androgen receptor
+P10275,2PIP,X-ray,1.80 A,AR,Androgen receptor
+P10275,2PIQ,X-ray,2.40 A,AR,Androgen receptor
+P10275,2PIR,X-ray,2.10 A,AR,Androgen receptor
+P10275,2PIT,X-ray,1.76 A,AR,Androgen receptor
+P10275,2PIU,X-ray,2.12 A,AR,Androgen receptor
+P10275,2PIV,X-ray,1.95 A,AR,Androgen receptor
+P10275,2PIW,X-ray,2.58 A,AR,Androgen receptor
+P10275,2PIX,X-ray,2.40 A,AR,Androgen receptor
+P10275,2PKL,X-ray,2.49 A,AR,Androgen receptor
+P10275,2PNU,X-ray,1.65 A,AR,Androgen receptor
+P10275,2Q7I,X-ray,1.87 A,AR,Androgen receptor
+P10275,2Q7J,X-ray,1.90 A,AR,Androgen receptor
+P10275,2Q7K,X-ray,1.80 A,AR,Androgen receptor
+P10275,2Q7L,X-ray,1.92 A,AR,Androgen receptor
+P10275,2YHD,X-ray,2.20 A,AR,Androgen receptor
+P10275,2YLO,X-ray,2.50 A,AR,Androgen receptor
+P10275,2YLP,X-ray,2.30 A,AR,Androgen receptor
+P10275,2YLQ,X-ray,2.40 A,AR,Androgen receptor
+P10275,2Z4J,X-ray,2.60 A,AR,Androgen receptor
+P10275,3B5R,X-ray,1.80 A,AR,Androgen receptor
+P10275,3B65,X-ray,1.80 A,AR,Androgen receptor
+P10275,3B66,X-ray,1.65 A,AR,Androgen receptor
+P10275,3B67,X-ray,1.90 A,AR,Androgen receptor
+P10275,3B68,X-ray,1.90 A,AR,Androgen receptor
+P10275,3BTR,X-ray,2.60 A,AR,Androgen receptor
+P10275,3L3X,X-ray,1.55 A,AR,Androgen receptor
+P10275,3L3Z,X-ray,2.00 A,AR,Androgen receptor
+P10275,3RLJ,X-ray,1.90 A,AR,Androgen receptor
+P10275,3RLL,X-ray,1.70 A,AR,Androgen receptor
+P10275,3V49,X-ray,1.70 A,AR,Androgen receptor
+P10275,3V4A,X-ray,1.95 A,AR,Androgen receptor
+P10275,3ZQT,X-ray,2.29 A,AR,Androgen receptor
+P10275,4HLW,X-ray,2.50 A,AR,Androgen receptor
+P10275,4K7A,X-ray,2.44 A,AR,Androgen receptor
+P10275,4OEA,X-ray,2.12 A,AR,Androgen receptor
+P10275,4OED,X-ray,2.79 A,AR,Androgen receptor
+P10275,4OEY,X-ray,1.83 A,AR,Androgen receptor
+P10275,4OEZ,X-ray,1.80 A,AR,Androgen receptor
+P10275,4OFR,X-ray,2.26 A,AR,Androgen receptor
+P10275,4OFU,X-ray,2.12 A,AR,Androgen receptor
+P10275,4OGH,X-ray,2.98 A,AR,Androgen receptor
+P10275,4OH5,X-ray,2.00 A,AR,Androgen receptor
+P10275,4OH6,X-ray,3.56 A,AR,Androgen receptor
+P10275,4OHA,X-ray,1.42 A,AR,Androgen receptor
+P10275,4OIL,X-ray,2.51 A,AR,Androgen receptor
+P10275,4OIU,X-ray,3.01 A,AR,Androgen receptor
+P10275,4OJ9,X-ray,3.31 A,AR,Androgen receptor
+P10275,4OJB,X-ray,2.00 A,AR,Androgen receptor
+P10275,4OK1,X-ray,2.09 A,AR,Androgen receptor
+P10275,4OKB,X-ray,2.95 A,AR,Androgen receptor
+P10275,4OKT,X-ray,2.50 A,AR,Androgen receptor
+P10275,4OKW,X-ray,2.00 A,AR,Androgen receptor
+P10275,4OKX,X-ray,2.10 A,AR,Androgen receptor
+P10275,4OLM,X-ray,2.80 A,AR,Androgen receptor
+P10275,4QL8,X-ray,2.10 A,AR,Androgen receptor
+P10275,5CJ6,X-ray,2.07 A,AR,Androgen receptor
+P10275,5JJM,X-ray,2.15 A,AR,Androgen receptor
+P10275,5T8E,X-ray,2.71 A,AR,Androgen receptor
+P10275,5T8J,X-ray,2.70 A,AR,Androgen receptor
+P10275,5V8Q,X-ray,1.44 A,AR,Androgen receptor
+P10275,5VO4,X-ray,2.35 A,AR,Androgen receptor
+P10275,7ZTX,X-ray,1.89 A,AR,Androgen receptor
+P10275,7ZTZ,X-ray,1.40 A,AR,Androgen receptor
+P10275,7ZU1,X-ray,1.68 A,AR,Androgen receptor
+P10275,7ZU2,X-ray,1.74 A,AR,Androgen receptor
+P10275,8E1A,X-ray,1.20 A,AR,Androgen receptor
+P10275,8FGY,X-ray,2.20 A,AR,Androgen receptor
+P10275,8FGZ,X-ray,1.61 A,AR,Androgen receptor
+P10275,8FH0,X-ray,1.59 A,AR,Androgen receptor
+P10275,8FH1,X-ray,1.69 A,AR,Androgen receptor
+P10275,8FH2,X-ray,1.59 A,AR,Androgen receptor
+P10275,8RM6,X-ray,2.05 A,AR,Androgen receptor
+P10275,8RM7,X-ray,2.25 A,AR,Androgen receptor
+P03372,1A52,X-ray,2.80 A,ESR1,Estrogen receptor
+P03372,1ERE,X-ray,3.10 A,ESR1,Estrogen receptor
+P03372,1ERR,X-ray,2.60 A,ESR1,Estrogen receptor
+P03372,1G50,X-ray,2.90 A,ESR1,Estrogen receptor
+P03372,1GWQ,X-ray,2.45 A,ESR1,Estrogen receptor
+P03372,1GWR,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,1HCP,NMR,-,ESR1,Estrogen receptor
+P03372,1HCQ,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,1L2I,X-ray,1.95 A,ESR1,Estrogen receptor
+P03372,1PCG,X-ray,2.70 A,ESR1,Estrogen receptor
+P03372,1QKT,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,1QKU,X-ray,3.20 A,ESR1,Estrogen receptor
+P03372,1R5K,X-ray,2.70 A,ESR1,Estrogen receptor
+P03372,1SJ0,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,1UOM,X-ray,2.28 A,ESR1,Estrogen receptor
+P03372,1X7E,X-ray,2.80 A,ESR1,Estrogen receptor
+P03372,1X7R,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,1XP1,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,1XP6,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,1XP9,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,1XPC,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,1XQC,X-ray,2.05 A,ESR1,Estrogen receptor
+P03372,1YIM,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,1YIN,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,1ZKY,X-ray,2.25 A,ESR1,Estrogen receptor
+P03372,2AYR,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,2B1V,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,2B1Z,X-ray,1.78 A,ESR1,Estrogen receptor
+P03372,2B23,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,2BJ4,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,2FAI,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,2G44,X-ray,2.65 A,ESR1,Estrogen receptor
+P03372,2G5O,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,2I0J,X-ray,2.90 A,ESR1,Estrogen receptor
+P03372,2IOG,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,2IOK,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,2JF9,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,2JFA,X-ray,2.55 A,ESR1,Estrogen receptor
+P03372,2LLO,NMR,-,ESR1,Estrogen receptor
+P03372,2LLQ,NMR,-,ESR1,Estrogen receptor
+P03372,2OCF,X-ray,2.95 A,ESR1,Estrogen receptor
+P03372,2OUZ,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,2P15,X-ray,1.94 A,ESR1,Estrogen receptor
+P03372,2POG,X-ray,1.84 A,ESR1,Estrogen receptor
+P03372,2Q6J,X-ray,2.70 A,ESR1,Estrogen receptor
+P03372,2Q70,X-ray,1.95 A,ESR1,Estrogen receptor
+P03372,2QA6,X-ray,2.60 A,ESR1,Estrogen receptor
+P03372,2QA8,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,2QAB,X-ray,1.89 A,ESR1,Estrogen receptor
+P03372,2QE4,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,2QGT,X-ray,2.15 A,ESR1,Estrogen receptor
+P03372,2QGW,X-ray,2.39 A,ESR1,Estrogen receptor
+P03372,2QH6,X-ray,2.70 A,ESR1,Estrogen receptor
+P03372,2QR9,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,2QSE,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,2QXM,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,2QXS,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,2QZO,X-ray,1.72 A,ESR1,Estrogen receptor
+P03372,2R6W,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,2R6Y,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,2YAT,X-ray,2.60 A,ESR1,Estrogen receptor
+P03372,2YJA,X-ray,1.82 A,ESR1,Estrogen receptor
+P03372,3CBM,X-ray,1.69 A,ESR1,Estrogen receptor
+P03372,3CBO,X-ray,1.65 A,ESR1,Estrogen receptor
+P03372,3CBP,X-ray,1.42 A,ESR1,Estrogen receptor
+P03372,3DT3,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,3ERD,X-ray,2.03 A,ESR1,Estrogen receptor
+P03372,3ERT,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,3HLV,X-ray,3.00 A,ESR1,Estrogen receptor
+P03372,3HM1,X-ray,2.33 A,ESR1,Estrogen receptor
+P03372,3L03,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,3OS8,X-ray,2.03 A,ESR1,Estrogen receptor
+P03372,3OS9,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,3OSA,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,3Q95,X-ray,2.05 A,ESR1,Estrogen receptor
+P03372,3UU7,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,3UUA,X-ray,2.05 A,ESR1,Estrogen receptor
+P03372,3UUC,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,3UUD,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,4AA6,X-ray,2.60 A,ESR1,Estrogen receptor
+P03372,4DMA,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,4IU7,X-ray,2.29 A,ESR1,Estrogen receptor
+P03372,4IUI,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,4IV2,X-ray,2.14 A,ESR1,Estrogen receptor
+P03372,4IV4,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,4IVW,X-ray,2.06 A,ESR1,Estrogen receptor
+P03372,4IVY,X-ray,1.95 A,ESR1,Estrogen receptor
+P03372,4IW6,X-ray,1.98 A,ESR1,Estrogen receptor
+P03372,4IW8,X-ray,2.04 A,ESR1,Estrogen receptor
+P03372,4IWC,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,4IWF,X-ray,1.93 A,ESR1,Estrogen receptor
+P03372,4JC3,X-ray,2.05 A,ESR1,Estrogen receptor
+P03372,4JDD,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,4MG5,X-ray,2.05 A,ESR1,Estrogen receptor
+P03372,4MG6,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,4MG7,X-ray,2.15 A,ESR1,Estrogen receptor
+P03372,4MG8,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,4MG9,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,4MGA,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,4MGB,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,4MGC,X-ray,2.15 A,ESR1,Estrogen receptor
+P03372,4MGD,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,4O6F,X-ray,2.82 A,ESR1,Estrogen receptor
+P03372,4PP6,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,4PPP,X-ray,2.69 A,ESR1,Estrogen receptor
+P03372,4PPS,X-ray,1.93 A,ESR1,Estrogen receptor
+P03372,4PXM,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,4Q13,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,4Q50,X-ray,3.07 A,ESR1,Estrogen receptor
+P03372,4TUZ,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,4TV1,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,4XI3,X-ray,2.49 A,ESR1,Estrogen receptor
+P03372,4ZN7,X-ray,1.93 A,ESR1,Estrogen receptor
+P03372,4ZN9,X-ray,2.21 A,ESR1,Estrogen receptor
+P03372,4ZNH,X-ray,1.93 A,ESR1,Estrogen receptor
+P03372,4ZNS,X-ray,1.86 A,ESR1,Estrogen receptor
+P03372,4ZNT,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,4ZNU,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,4ZNV,X-ray,1.77 A,ESR1,Estrogen receptor
+P03372,4ZNW,X-ray,2.31 A,ESR1,Estrogen receptor
+P03372,5AAU,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,5AAV,X-ray,1.95 A,ESR1,Estrogen receptor
+P03372,5ACC,X-ray,1.88 A,ESR1,Estrogen receptor
+P03372,5AK2,X-ray,2.19 A,ESR1,Estrogen receptor
+P03372,5DI7,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5DID,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5DIE,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5DIG,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5DK9,X-ray,2.28 A,ESR1,Estrogen receptor
+P03372,5DKB,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5DKE,X-ray,2.60 A,ESR1,Estrogen receptor
+P03372,5DKG,X-ray,2.15 A,ESR1,Estrogen receptor
+P03372,5DKS,X-ray,2.60 A,ESR1,Estrogen receptor
+P03372,5DL4,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,5DLR,X-ray,2.26 A,ESR1,Estrogen receptor
+P03372,5DMC,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5DMF,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5DP0,X-ray,2.38 A,ESR1,Estrogen receptor
+P03372,5DRJ,X-ray,2.07 A,ESR1,Estrogen receptor
+P03372,5DRM,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5DTV,X-ray,2.29 A,ESR1,Estrogen receptor
+P03372,5DU5,X-ray,2.19 A,ESR1,Estrogen receptor
+P03372,5DUE,X-ray,2.09 A,ESR1,Estrogen receptor
+P03372,5DUG,X-ray,2.25 A,ESR1,Estrogen receptor
+P03372,5DUH,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5DVS,X-ray,2.28 A,ESR1,Estrogen receptor
+P03372,5DVV,X-ray,2.50 A,ESR1,Estrogen receptor
+P03372,5DWE,X-ray,1.92 A,ESR1,Estrogen receptor
+P03372,5DWG,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,5DWI,X-ray,2.43 A,ESR1,Estrogen receptor
+P03372,5DWJ,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,5DX3,X-ray,2.09 A,ESR1,Estrogen receptor
+P03372,5DXB,X-ray,2.08 A,ESR1,Estrogen receptor
+P03372,5DXE,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,5DXG,X-ray,1.86 A,ESR1,Estrogen receptor
+P03372,5DXK,X-ray,2.23 A,ESR1,Estrogen receptor
+P03372,5DXM,X-ray,2.37 A,ESR1,Estrogen receptor
+P03372,5DXP,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,5DXQ,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5DXR,X-ray,2.28 A,ESR1,Estrogen receptor
+P03372,5DY8,X-ray,2.03 A,ESR1,Estrogen receptor
+P03372,5DYB,X-ray,2.27 A,ESR1,Estrogen receptor
+P03372,5DYD,X-ray,2.48 A,ESR1,Estrogen receptor
+P03372,5DZ0,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5DZ1,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,5DZ3,X-ray,2.15 A,ESR1,Estrogen receptor
+P03372,5DZH,X-ray,2.11 A,ESR1,Estrogen receptor
+P03372,5DZI,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,5E0W,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,5E0X,X-ray,2.01 A,ESR1,Estrogen receptor
+P03372,5E14,X-ray,2.22 A,ESR1,Estrogen receptor
+P03372,5E15,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,5E19,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5E1C,X-ray,1.98 A,ESR1,Estrogen receptor
+P03372,5EGV,X-ray,2.86 A,ESR1,Estrogen receptor
+P03372,5EHJ,X-ray,2.50 A,ESR1,Estrogen receptor
+P03372,5EI1,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5EIT,X-ray,2.68 A,ESR1,Estrogen receptor
+P03372,5FQP,X-ray,1.88 A,ESR1,Estrogen receptor
+P03372,5FQR,X-ray,1.88 A,ESR1,Estrogen receptor
+P03372,5FQS,X-ray,1.94 A,ESR1,Estrogen receptor
+P03372,5FQT,X-ray,1.99 A,ESR1,Estrogen receptor
+P03372,5FQV,X-ray,1.74 A,ESR1,Estrogen receptor
+P03372,5GS4,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5GTR,X-ray,2.80 A,ESR1,Estrogen receptor
+P03372,5HYR,X-ray,2.27 A,ESR1,Estrogen receptor
+P03372,5JMM,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,5KCC,X-ray,2.39 A,ESR1,Estrogen receptor
+P03372,5KCD,X-ray,1.82 A,ESR1,Estrogen receptor
+P03372,5KCE,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,5KCF,X-ray,2.07 A,ESR1,Estrogen receptor
+P03372,5KCT,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,5KCU,X-ray,2.03 A,ESR1,Estrogen receptor
+P03372,5KCW,X-ray,1.91 A,ESR1,Estrogen receptor
+P03372,5KD9,X-ray,1.78 A,ESR1,Estrogen receptor
+P03372,5KR9,X-ray,2.25 A,ESR1,Estrogen receptor
+P03372,5KRA,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5KRC,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5KRF,X-ray,2.19 A,ESR1,Estrogen receptor
+P03372,5KRH,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5KRI,X-ray,2.25 A,ESR1,Estrogen receptor
+P03372,5KRJ,X-ray,2.70 A,ESR1,Estrogen receptor
+P03372,5KRK,X-ray,2.39 A,ESR1,Estrogen receptor
+P03372,5KRL,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5KRM,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5KRO,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,5N10,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,5T0X,NMR,-,ESR1,Estrogen receptor
+P03372,5T1Z,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,5T92,X-ray,2.22 A,ESR1,Estrogen receptor
+P03372,5T97,X-ray,3.00 A,ESR1,Estrogen receptor
+P03372,5TLD,X-ray,2.38 A,ESR1,Estrogen receptor
+P03372,5TLF,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,5TLG,X-ray,2.23 A,ESR1,Estrogen receptor
+P03372,5TLL,X-ray,2.42 A,ESR1,Estrogen receptor
+P03372,5TLM,X-ray,2.50 A,ESR1,Estrogen receptor
+P03372,5TLO,X-ray,2.28 A,ESR1,Estrogen receptor
+P03372,5TLP,X-ray,2.08 A,ESR1,Estrogen receptor
+P03372,5TLT,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,5TLU,X-ray,2.22 A,ESR1,Estrogen receptor
+P03372,5TLV,X-ray,2.32 A,ESR1,Estrogen receptor
+P03372,5TLX,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,5TLY,X-ray,2.14 A,ESR1,Estrogen receptor
+P03372,5TM1,X-ray,2.23 A,ESR1,Estrogen receptor
+P03372,5TM2,X-ray,2.60 A,ESR1,Estrogen receptor
+P03372,5TM3,X-ray,2.19 A,ESR1,Estrogen receptor
+P03372,5TM4,X-ray,2.25 A,ESR1,Estrogen receptor
+P03372,5TM5,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5TM6,X-ray,2.54 A,ESR1,Estrogen receptor
+P03372,5TM7,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,5TM8,X-ray,1.99 A,ESR1,Estrogen receptor
+P03372,5TM9,X-ray,2.50 A,ESR1,Estrogen receptor
+P03372,5TML,X-ray,2.25 A,ESR1,Estrogen receptor
+P03372,5TMM,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,5TMO,X-ray,2.17 A,ESR1,Estrogen receptor
+P03372,5TMQ,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5TMR,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,5TMS,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5TMT,X-ray,2.05 A,ESR1,Estrogen receptor
+P03372,5TMU,X-ray,2.43 A,ESR1,Estrogen receptor
+P03372,5TMV,X-ray,2.38 A,ESR1,Estrogen receptor
+P03372,5TMW,X-ray,2.29 A,ESR1,Estrogen receptor
+P03372,5TMZ,X-ray,2.21 A,ESR1,Estrogen receptor
+P03372,5TN1,X-ray,2.06 A,ESR1,Estrogen receptor
+P03372,5TN3,X-ray,2.54 A,ESR1,Estrogen receptor
+P03372,5TN4,X-ray,1.86 A,ESR1,Estrogen receptor
+P03372,5TN5,X-ray,1.89 A,ESR1,Estrogen receptor
+P03372,5TN6,X-ray,2.09 A,ESR1,Estrogen receptor
+P03372,5TN7,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,5TN8,X-ray,2.65 A,ESR1,Estrogen receptor
+P03372,5TN9,X-ray,2.25 A,ESR1,Estrogen receptor
+P03372,5TNB,X-ray,2.08 A,ESR1,Estrogen receptor
+P03372,5U2B,X-ray,2.22 A,ESR1,Estrogen receptor
+P03372,5U2D,X-ray,1.86 A,ESR1,Estrogen receptor
+P03372,5UFW,X-ray,1.58 A,ESR1,Estrogen receptor
+P03372,5UFX,X-ray,1.55 A,ESR1,Estrogen receptor
+P03372,5W9C,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,5W9D,X-ray,1.65 A,ESR1,Estrogen receptor
+P03372,5WGD,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,5WGQ,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,6B0F,X-ray,2.86 A,ESR1,Estrogen receptor
+P03372,6C42,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,6CBZ,X-ray,1.65 A,ESR1,Estrogen receptor
+P03372,6CHW,X-ray,1.89 A,ESR1,Estrogen receptor
+P03372,6CHZ,X-ray,1.68 A,ESR1,Estrogen receptor
+P03372,6CZN,X-ray,2.50 A,ESR1,Estrogen receptor
+P03372,6D0F,X-ray,2.50 A,ESR1,Estrogen receptor
+P03372,6DF6,X-ray,2.50 A,ESR1,Estrogen receptor
+P03372,6DFN,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,6HHP,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,6HKB,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,6HKF,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,6HMU,X-ray,1.20 A,ESR1,Estrogen receptor
+P03372,6IAR,X-ray,1.84 A,ESR1,Estrogen receptor
+P03372,6OWC,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,6PET,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,6PFM,X-ray,2.84 A,ESR1,Estrogen receptor
+P03372,6PIT,X-ray,2.25 A,ESR1,Estrogen receptor
+P03372,6PSJ,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,6SBO,X-ray,1.48 A,ESR1,Estrogen receptor
+P03372,6SQ0,X-ray,1.77 A,ESR1,Estrogen receptor
+P03372,6SUO,X-ray,1.74 A,ESR1,Estrogen receptor
+P03372,6TJM,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,6TL3,X-ray,2.46 A,ESR1,Estrogen receptor
+P03372,6V87,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,6V8T,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,6VGH,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,6VJD,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,6VPF,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,6WOK,X-ray,2.31 A,ESR1,Estrogen receptor
+P03372,6ZOQ,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,6ZOR,X-ray,1.97 A,ESR1,Estrogen receptor
+P03372,6ZOS,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,7B9M,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,7B9R,X-ray,1.15 A,ESR1,Estrogen receptor
+P03372,7B9T,X-ray,1.15 A,ESR1,Estrogen receptor
+P03372,7BA3,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,7BA5,X-ray,1.45 A,ESR1,Estrogen receptor
+P03372,7BA6,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,7BA7,X-ray,1.45 A,ESR1,Estrogen receptor
+P03372,7BA8,X-ray,1.20 A,ESR1,Estrogen receptor
+P03372,7BA9,X-ray,1.48 A,ESR1,Estrogen receptor
+P03372,7BAA,X-ray,1.10 A,ESR1,Estrogen receptor
+P03372,7BAB,X-ray,1.30 A,ESR1,Estrogen receptor
+P03372,7JHD,X-ray,2.40 A,ESR1,Estrogen receptor
+P03372,7KBS,X-ray,1.83 A,ESR1,Estrogen receptor
+P03372,7MSA,X-ray,2.24 A,ESR1,Estrogen receptor
+P03372,7N9O,X-ray,2.00 A,ESR1,Estrogen receptor
+P03372,7NDO,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,7NEL,X-ray,1.45 A,ESR1,Estrogen receptor
+P03372,7NFB,X-ray,1.33 A,ESR1,Estrogen receptor
+P03372,7NFW,X-ray,1.19 A,ESR1,Estrogen receptor
+P03372,7NIZ,X-ray,1.48 A,ESR1,Estrogen receptor
+P03372,7OPW,X-ray,1.81 A,ESR1,Estrogen receptor
+P03372,7OQ7,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,7OQ8,X-ray,1.43 A,ESR1,Estrogen receptor
+P03372,7PWT,X-ray,2.31 A,ESR1,Estrogen receptor
+P03372,7PWZ,X-ray,2.50 A,ESR1,Estrogen receptor
+P03372,7QVJ,X-ray,1.68 A,ESR1,Estrogen receptor
+P03372,7QVL,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,7R62,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,7RKE,X-ray,1.55 A,ESR1,Estrogen receptor
+P03372,7RNM,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,7RRX,X-ray,1.78 A,ESR1,Estrogen receptor
+P03372,7RRY,X-ray,1.87 A,ESR1,Estrogen receptor
+P03372,7RRZ,X-ray,1.83 A,ESR1,Estrogen receptor
+P03372,7RS0,X-ray,1.67 A,ESR1,Estrogen receptor
+P03372,7RS1,X-ray,1.59 A,ESR1,Estrogen receptor
+P03372,7RS2,X-ray,1.72 A,ESR1,Estrogen receptor
+P03372,7RS3,X-ray,1.84 A,ESR1,Estrogen receptor
+P03372,7RS4,X-ray,1.78 A,ESR1,Estrogen receptor
+P03372,7RS7,X-ray,1.58 A,ESR1,Estrogen receptor
+P03372,7RS8,X-ray,1.64 A,ESR1,Estrogen receptor
+P03372,7RS9,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,7SFO,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,7T2X,X-ray,2.60 A,ESR1,Estrogen receptor
+P03372,7TE7,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,7UJ7,X-ray,1.68 A,ESR1,Estrogen receptor
+P03372,7UJ8,X-ray,2.38 A,ESR1,Estrogen receptor
+P03372,7UJC,X-ray,1.78 A,ESR1,Estrogen receptor
+P03372,7UJF,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,7UJM,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,7UJO,X-ray,1.45 A,ESR1,Estrogen receptor
+P03372,7UJW,X-ray,2.60 A,ESR1,Estrogen receptor
+P03372,7UJY,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,7WNV,X-ray,2.30 A,ESR1,Estrogen receptor
+P03372,7Y8F,X-ray,2.22 A,ESR1,Estrogen receptor
+P03372,7Y8G,X-ray,2.14 A,ESR1,Estrogen receptor
+P03372,7YMK,X-ray,2.25 A,ESR1,Estrogen receptor
+P03372,8AFN,X-ray,1.36 A,ESR1,Estrogen receptor
+P03372,8AI0,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8ALR,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8ALT,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8ALV,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8ALW,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8AM7,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8ANF,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8AOY,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8APS,X-ray,1.20 A,ESR1,Estrogen receptor
+P03372,8AQ1,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8AQC,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8AQE,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8AQZ,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8AR4,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8AR5,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8ARG,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8ARO,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8ARQ,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8ARR,X-ray,1.35 A,ESR1,Estrogen receptor
+P03372,8ARW,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8ARX,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8ARY,X-ray,1.45 A,ESR1,Estrogen receptor
+P03372,8ARZ,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8AS1,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8AT9,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8ATP,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8AU2,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8AUS,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8AUY,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8AV3,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,8AV4,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8AV7,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8AV8,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,8AWG,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,8AXE,X-ray,1.80 A,ESR1,Estrogen receptor
+P03372,8AXU,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8AZE,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8B39,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8BWJ,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BWX,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BWZ,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BX0,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BX3,X-ray,1.20 A,ESR1,Estrogen receptor
+P03372,8BX4,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BXI,X-ray,1.20 A,ESR1,Estrogen receptor
+P03372,8BXM,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BXN,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BXO,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BXQ,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BXS,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BY9,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BYB,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BYC,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BYD,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BYE,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BYF,X-ray,1.65 A,ESR1,Estrogen receptor
+P03372,8BYG,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,8BYO,X-ray,1.20 A,ESR1,Estrogen receptor
+P03372,8BYY,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8BYZ,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8BZ0,X-ray,1.20 A,ESR1,Estrogen receptor
+P03372,8BZ9,X-ray,1.30 A,ESR1,Estrogen receptor
+P03372,8BZA,X-ray,1.25 A,ESR1,Estrogen receptor
+P03372,8BZB,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,8BZC,X-ray,1.10 A,ESR1,Estrogen receptor
+P03372,8BZD,X-ray,1.50 A,ESR1,Estrogen receptor
+P03372,8BZE,X-ray,1.43 A,ESR1,Estrogen receptor
+P03372,8BZF,X-ray,1.53 A,ESR1,Estrogen receptor
+P03372,8BZG,X-ray,1.49 A,ESR1,Estrogen receptor
+P03372,8BZH,X-ray,1.46 A,ESR1,Estrogen receptor
+P03372,8BZT,X-ray,1.65 A,ESR1,Estrogen receptor
+P03372,8BZW,X-ray,1.10 A,ESR1,Estrogen receptor
+P03372,8C04,X-ray,1.10 A,ESR1,Estrogen receptor
+P03372,8C0K,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8C0L,X-ray,1.60 A,ESR1,Estrogen receptor
+P03372,8C42,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8C4F,X-ray,1.40 A,ESR1,Estrogen receptor
+P03372,8C4G,X-ray,1.46 A,ESR1,Estrogen receptor
+P03372,8DU6,X-ray,2.10 A,ESR1,Estrogen receptor
+P03372,8DU8,X-ray,1.47 A,ESR1,Estrogen receptor
+P03372,8DU9,X-ray,2.50 A,ESR1,Estrogen receptor
+P03372,8DUB,X-ray,1.84 A,ESR1,Estrogen receptor
+P03372,8DUC,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,8DUD,X-ray,1.81 A,ESR1,Estrogen receptor
+P03372,8DUG,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,8DUH,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,8DUI,X-ray,2.04 A,ESR1,Estrogen receptor
+P03372,8DUK,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,8DUS,X-ray,1.90 A,ESR1,Estrogen receptor
+P03372,8DV5,X-ray,1.85 A,ESR1,Estrogen receptor
+P03372,8DV7,X-ray,1.59 A,ESR1,Estrogen receptor
+P03372,8DV8,X-ray,1.70 A,ESR1,Estrogen receptor
+P03372,8DVB,X-ray,2.19 A,ESR1,Estrogen receptor
+P03372,8EV1,X-ray,1.83 A,ESR1,Estrogen receptor
+P03372,8EV2,X-ray,2.01 A,ESR1,Estrogen receptor
+P03372,8VYT,X-ray,1.61 A,ESR1,Estrogen receptor
+P03372,8VYX,X-ray,1.69 A,ESR1,Estrogen receptor
+P03372,8VZ0,X-ray,1.86 A,ESR1,Estrogen receptor
+P03372,8VZ1,X-ray,1.82 A,ESR1,Estrogen receptor
+P03372,8VZP,X-ray,1.72 A,ESR1,Estrogen receptor
+P03372,8VZQ,X-ray,1.75 A,ESR1,Estrogen receptor
+P03372,8W03,X-ray,1.68 A,ESR1,Estrogen receptor
+P03372,8W07,X-ray,1.83 A,ESR1,Estrogen receptor
+P03372,9BPX,X-ray,2.20 A,ESR1,Estrogen receptor
+P03372,9BQE,X-ray,1.98 A,ESR1,Estrogen receptor
+P03372,9BU1,X-ray,1.75 A,ESR1,Estrogen receptor
+Q92731,1L2J,X-ray,2.95 A,ESR2,Estrogen receptor beta
+Q92731,1NDE,X-ray,3.00 A,ESR2,Estrogen receptor beta
+Q92731,1QKM,X-ray,1.80 A,ESR2,Estrogen receptor beta
+Q92731,1U3Q,X-ray,2.40 A,ESR2,Estrogen receptor beta
+Q92731,1U3R,X-ray,2.21 A,ESR2,Estrogen receptor beta
+Q92731,1U3S,X-ray,2.50 A,ESR2,Estrogen receptor beta
+Q92731,1U9E,X-ray,2.40 A,ESR2,Estrogen receptor beta
+Q92731,1X76,X-ray,2.20 A,ESR2,Estrogen receptor beta
+Q92731,1X78,X-ray,2.30 A,ESR2,Estrogen receptor beta
+Q92731,1X7B,X-ray,2.30 A,ESR2,Estrogen receptor beta
+Q92731,1X7J,X-ray,2.30 A,ESR2,Estrogen receptor beta
+Q92731,1YY4,X-ray,2.70 A,ESR2,Estrogen receptor beta
+Q92731,1YYE,X-ray,2.03 A,ESR2,Estrogen receptor beta
+Q92731,1ZAF,X-ray,2.20 A,ESR2,Estrogen receptor beta
+Q92731,2FSZ,X-ray,2.20 A,ESR2,Estrogen receptor beta
+Q92731,2GIU,X-ray,2.20 A,ESR2,Estrogen receptor beta
+Q92731,2I0G,X-ray,2.50 A,ESR2,Estrogen receptor beta
+Q92731,2JJ3,X-ray,2.28 A,ESR2,Estrogen receptor beta
+Q92731,2NV7,X-ray,2.10 A,ESR2,Estrogen receptor beta
+Q92731,2QTU,X-ray,2.53 A,ESR2,Estrogen receptor beta
+Q92731,2YJD,X-ray,1.93 A,ESR2,Estrogen receptor beta
+Q92731,2YLY,X-ray,3.20 A,ESR2,Estrogen receptor beta
+Q92731,2Z4B,X-ray,2.34 A,ESR2,Estrogen receptor beta
+Q92731,3OLL,X-ray,1.50 A,ESR2,Estrogen receptor beta
+Q92731,3OLS,X-ray,2.20 A,ESR2,Estrogen receptor beta
+Q92731,3OMO,X-ray,2.21 A,ESR2,Estrogen receptor beta
+Q92731,3OMP,X-ray,2.05 A,ESR2,Estrogen receptor beta
+Q92731,3OMQ,X-ray,1.97 A,ESR2,Estrogen receptor beta
+Q92731,4J24,X-ray,2.10 A,ESR2,Estrogen receptor beta
+Q92731,4J26,X-ray,2.30 A,ESR2,Estrogen receptor beta
+Q92731,4ZI1,X-ray,2.10 A,ESR2,Estrogen receptor beta
+Q92731,5TOA,X-ray,2.50 A,ESR2,Estrogen receptor beta
+Q92731,7XVY,X-ray,1.54 A,ESR2,Estrogen receptor beta
+Q92731,7XVZ,X-ray,2.08 A,ESR2,Estrogen receptor beta
+Q92731,7XWP,X-ray,1.92 A,ESR2,Estrogen receptor beta
+Q92731,7XWQ,X-ray,1.89 A,ESR2,Estrogen receptor beta
+Q92731,7XWR,X-ray,2.16 A,ESR2,Estrogen receptor beta
+P04150,1M2Z,X-ray,2.50 A,NR3C1,Glucocorticoid receptor
+P04150,1NHZ,X-ray,2.30 A,NR3C1,Glucocorticoid receptor
+P04150,1P93,X-ray,2.70 A,NR3C1,Glucocorticoid receptor
+P04150,3BQD,X-ray,2.50 A,NR3C1,Glucocorticoid receptor
+P04150,3CLD,X-ray,2.84 A,NR3C1,Glucocorticoid receptor
+P04150,3E7C,X-ray,2.15 A,NR3C1,Glucocorticoid receptor
+P04150,3H52,X-ray,2.80 A,NR3C1,Glucocorticoid receptor
+P04150,3K22,X-ray,2.10 A,NR3C1,Glucocorticoid receptor
+P04150,3K23,X-ray,3.00 A,NR3C1,Glucocorticoid receptor
+P04150,4CSJ,X-ray,2.30 A,NR3C1,Glucocorticoid receptor
+P04150,4HN5,X-ray,1.90 A,NR3C1,Glucocorticoid receptor
+P04150,4HN6,X-ray,2.55 A,NR3C1,Glucocorticoid receptor
+P04150,4LSJ,X-ray,2.35 A,NR3C1,Glucocorticoid receptor
+P04150,4MDD,X-ray,2.40 A,NR3C1,Glucocorticoid receptor
+P04150,4P6W,X-ray,1.95 A,NR3C1,Glucocorticoid receptor
+P04150,4P6X,X-ray,2.50 A,NR3C1,Glucocorticoid receptor
+P04150,4UDC,X-ray,2.50 A,NR3C1,Glucocorticoid receptor
+P04150,4UDD,X-ray,1.80 A,NR3C1,Glucocorticoid receptor
+P04150,5CBX,X-ray,2.00 A,NR3C1,Glucocorticoid receptor
+P04150,5CBY,X-ray,2.00 A,NR3C1,Glucocorticoid receptor
+P04150,5CBZ,X-ray,2.20 A,NR3C1,Glucocorticoid receptor
+P04150,5CC1,X-ray,2.30 A,NR3C1,Glucocorticoid receptor
+P04150,5E69,X-ray,1.85 A,NR3C1,Glucocorticoid receptor
+P04150,5E6A,X-ray,2.20 A,NR3C1,Glucocorticoid receptor
+P04150,5E6B,X-ray,2.25 A,NR3C1,Glucocorticoid receptor
+P04150,5E6C,X-ray,2.20 A,NR3C1,Glucocorticoid receptor
+P04150,5E6D,X-ray,2.40 A,NR3C1,Glucocorticoid receptor
+P04150,5EMC,X-ray,2.30 A,NR3C1,Glucocorticoid receptor
+P04150,5EMP,X-ray,2.30 A,NR3C1,Glucocorticoid receptor
+P04150,5EMQ,X-ray,2.30 A,NR3C1,Glucocorticoid receptor
+P04150,5G3J,X-ray,2.40 A,NR3C1,Glucocorticoid receptor
+P04150,5G5W,X-ray,2.20 A,NR3C1,Glucocorticoid receptor
+P04150,5NFP,X-ray,2.10 A,NR3C1,Glucocorticoid receptor
+P04150,5NFT,X-ray,2.30 A,NR3C1,Glucocorticoid receptor
+P04150,5UC1,X-ray,2.35 A,NR3C1,Glucocorticoid receptor
+P04150,5UC3,X-ray,2.01 A,NR3C1,Glucocorticoid receptor
+P04150,5VA0,X-ray,2.29 A,NR3C1,Glucocorticoid receptor
+P04150,5VA7,X-ray,2.15 A,NR3C1,Glucocorticoid receptor
+P04150,6BQU,X-ray,2.50 A,NR3C1,Glucocorticoid receptor
+P04150,6CFN,X-ray,2.50 A,NR3C1,Glucocorticoid receptor
+P04150,6DXK,X-ray,3.05 A,NR3C1,Glucocorticoid receptor
+P04150,6EL6,X-ray,2.40 A,NR3C1,Glucocorticoid receptor
+P04150,6EL7,X-ray,2.18 A,NR3C1,Glucocorticoid receptor
+P04150,6EL9,X-ray,2.19 A,NR3C1,Glucocorticoid receptor
+P04150,6X6D,X-ray,2.48 A,NR3C1,Glucocorticoid receptor
+P04150,6X6E,X-ray,2.00 A,NR3C1,Glucocorticoid receptor
+P04150,6YMO,X-ray,2.02 A,NR3C1,Glucocorticoid receptor
+P04150,6YO8,X-ray,2.09 A,NR3C1,Glucocorticoid receptor
+P04150,6YOS,X-ray,2.75 A,NR3C1,Glucocorticoid receptor
+P04150,7KRJ,EM,2.56 A,NR3C1,Glucocorticoid receptor
+P04150,7KW7,EM,3.57 A,NR3C1,Glucocorticoid receptor
+P04150,7PRV,X-ray,2.70 A,NR3C1,Glucocorticoid receptor
+P04150,7PRW,X-ray,2.50 A,NR3C1,Glucocorticoid receptor
+P04150,7PRX,X-ray,2.20 A,NR3C1,Glucocorticoid receptor
+P04150,8A9G,X-ray,1.96 A,NR3C1,Glucocorticoid receptor
+P04150,8FFV,EM,3.01 A,NR3C1,Glucocorticoid receptor
+P04150,8FFW,EM,3.23 A,NR3C1,Glucocorticoid receptor
+P04150,8VKZ,X-ray,2.13 A,NR3C1,Glucocorticoid receptor
+P08235,1Y9R,X-ray,1.96 A,NR3C2,Mineralocorticoid receptor
+P08235,1YA3,X-ray,2.34 A,NR3C2,Mineralocorticoid receptor
+P08235,2A3I,X-ray,1.95 A,NR3C2,Mineralocorticoid receptor
+P08235,2AA2,X-ray,1.95 A,NR3C2,Mineralocorticoid receptor
+P08235,2AA5,X-ray,2.20 A,NR3C2,Mineralocorticoid receptor
+P08235,2AA6,X-ray,1.95 A,NR3C2,Mineralocorticoid receptor
+P08235,2AA7,X-ray,2.20 A,NR3C2,Mineralocorticoid receptor
+P08235,2AAX,X-ray,1.75 A,NR3C2,Mineralocorticoid receptor
+P08235,2AB2,X-ray,1.85 A,NR3C2,Mineralocorticoid receptor
+P08235,2ABI,X-ray,2.33 A,NR3C2,Mineralocorticoid receptor
+P08235,2OAX,X-ray,2.29 A,NR3C2,Mineralocorticoid receptor
+P08235,3VHU,X-ray,2.11 A,NR3C2,Mineralocorticoid receptor
+P08235,3VHV,X-ray,1.35 A,NR3C2,Mineralocorticoid receptor
+P08235,3WFF,X-ray,2.05 A,NR3C2,Mineralocorticoid receptor
+P08235,3WFG,X-ray,1.40 A,NR3C2,Mineralocorticoid receptor
+P08235,4PF3,X-ray,1.10 A,NR3C2,Mineralocorticoid receptor
+P08235,4TNT,X-ray,2.39 A,NR3C2,Mineralocorticoid receptor
+P08235,4UDA,X-ray,2.03 A,NR3C2,Mineralocorticoid receptor
+P08235,4UDB,X-ray,2.36 A,NR3C2,Mineralocorticoid receptor
+P08235,5HCV,X-ray,2.50 A,NR3C2,Mineralocorticoid receptor
+P08235,5L7E,X-ray,1.86 A,NR3C2,Mineralocorticoid receptor
+P08235,5L7G,X-ray,2.01 A,NR3C2,Mineralocorticoid receptor
+P08235,5L7H,X-ray,1.84 A,NR3C2,Mineralocorticoid receptor
+P08235,5MWP,X-ray,1.82 A,NR3C2,Mineralocorticoid receptor
+P08235,5MWY,X-ray,1.75 A,NR3C2,Mineralocorticoid receptor
+P08235,6GEV,X-ray,1.54 A,NR3C2,Mineralocorticoid receptor
+P08235,6GG8,X-ray,1.80 A,NR3C2,Mineralocorticoid receptor
+P08235,6GGG,X-ray,1.71 A,NR3C2,Mineralocorticoid receptor
+P08235,6L88,X-ray,3.00 A,NR3C2,Mineralocorticoid receptor
+P06401,1A28,X-ray,1.80 A,PGR,Progesterone receptor
+P06401,1E3K,X-ray,2.80 A,PGR,Progesterone receptor
+P06401,1SQN,X-ray,1.45 A,PGR,Progesterone receptor
+P06401,1SR7,X-ray,1.46 A,PGR,Progesterone receptor
+P06401,1ZUC,X-ray,2.00 A,PGR,Progesterone receptor
+P06401,2C7A,X-ray,2.50 A,PGR,Progesterone receptor
+P06401,2OVH,X-ray,2.00 A,PGR,Progesterone receptor
+P06401,2OVM,X-ray,2.60 A,PGR,Progesterone receptor
+P06401,2W8Y,X-ray,1.80 A,PGR,Progesterone receptor
+P06401,3D90,X-ray,2.26 A,PGR,Progesterone receptor
+P06401,3G8O,X-ray,1.90 A,PGR,Progesterone receptor
+P06401,3HQ5,X-ray,2.10 A,PGR,Progesterone receptor
+P06401,3KBA,X-ray,2.00 A,PGR,Progesterone receptor
+P06401,3ZR7,X-ray,1.65 A,PGR,Progesterone receptor
+P06401,3ZRA,X-ray,1.90 A,PGR,Progesterone receptor
+P06401,3ZRB,X-ray,1.80 A,PGR,Progesterone receptor
+P06401,4A2J,X-ray,2.00 A,PGR,Progesterone receptor
+P06401,4APU,X-ray,1.90 A,PGR,Progesterone receptor
+P06401,4OAR,X-ray,2.41 A,PGR,Progesterone receptor
+P06401,5CC0,X-ray,2.40 A,PGR,Progesterone receptor
+Q07869,1I7G,X-ray,2.20 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,1K7L,X-ray,2.50 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,1KKQ,X-ray,3.00 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,2NPA,X-ray,2.30 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,2P54,X-ray,1.79 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,2REW,X-ray,2.35 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,2ZNN,X-ray,2.01 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,3ET1,X-ray,2.50 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,3FEI,X-ray,2.40 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,3G8I,X-ray,2.20 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,3KDT,X-ray,2.70 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,3KDU,X-ray,2.07 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,3SP6,X-ray,2.21 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,3VI8,X-ray,1.75 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,4BCR,X-ray,2.50 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,4CI4,X-ray,2.30 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,5AZT,X-ray,3.45 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,5HYK,X-ray,1.83 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KAX,X-ray,1.23 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KAY,X-ray,1.74 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KAZ,X-ray,1.48 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB0,X-ray,1.35 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB1,X-ray,1.25 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB2,X-ray,1.95 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB3,X-ray,1.45 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB4,X-ray,1.42 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB5,X-ray,1.95 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB6,X-ray,1.43 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB7,X-ray,2.14 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB8,X-ray,1.47 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KB9,X-ray,1.55 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KBA,X-ray,1.82 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KXX,X-ray,1.95 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KXY,X-ray,2.00 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6KYP,X-ray,2.86 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6L36,X-ray,3.30 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6L37,X-ray,2.91 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6L38,X-ray,2.76 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6L96,X-ray,3.20 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6LX4,X-ray,2.13 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6LX5,X-ray,1.87 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6LX6,X-ray,1.30 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6LX7,X-ray,1.41 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6LX8,X-ray,1.54 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6LX9,X-ray,1.40 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6LXA,X-ray,1.23 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6LXB,X-ray,2.36 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,6LXC,X-ray,2.03 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7BPY,X-ray,2.09 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7BPZ,X-ray,2.43 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7BQ0,X-ray,1.77 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7BQ1,X-ray,1.52 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7BQ2,X-ray,1.52 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7BQ3,X-ray,1.98 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7BQ4,X-ray,1.62 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7C6Q,X-ray,2.76 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7E5F,X-ray,1.79 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7E5G,X-ray,1.66 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7E5H,X-ray,1.66 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,7E5I,X-ray,1.58 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,8HUK,X-ray,2.98 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,8HUN,X-ray,2.01 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,8HUQ,X-ray,1.65 A,PPARA,Peroxisome proliferator-activated receptor alpha
+Q07869,8RCE,X-ray,3.00 A,PPARA,Peroxisome proliferator-activated receptor alpha
+P37231,1FM6,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1FM9,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1I7I,X-ray,2.35 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1K74,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1KNU,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1NYX,X-ray,2.65 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1PRG,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1RDT,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1WM0,X-ray,2.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1ZEO,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,1ZGY,X-ray,1.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ATH,X-ray,2.28 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2F4B,X-ray,2.07 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2FVJ,X-ray,1.99 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2G0G,X-ray,2.54 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2G0H,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2GTK,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2HFP,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2HWQ,X-ray,1.97 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2HWR,X-ray,2.34 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2I4J,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2I4P,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2I4Z,X-ray,2.25 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2OM9,X-ray,2.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2P4Y,X-ray,2.25 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2POB,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2PRG,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2Q59,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2Q5P,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2Q5S,X-ray,2.05 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2Q61,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2Q6R,X-ray,2.41 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2Q6S,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2Q8S,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2QMV,NMR,-,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2VSR,X-ray,2.05 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2VST,X-ray,2.35 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2VV0,X-ray,2.55 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2VV1,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2VV2,X-ray,2.75 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2VV3,X-ray,2.85 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2VV4,X-ray,2.35 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2XKW,X-ray,2.02 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2YFE,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ZK0,X-ray,2.36 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ZK1,X-ray,2.61 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ZK2,X-ray,2.26 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ZK3,X-ray,2.58 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ZK4,X-ray,2.57 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ZK5,X-ray,2.45 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ZK6,X-ray,2.41 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ZNO,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,2ZVT,X-ray,1.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3ADS,X-ray,2.25 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3ADT,X-ray,2.70 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3ADU,X-ray,2.77 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3ADV,X-ray,2.27 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3ADW,X-ray,2.07 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3ADX,X-ray,1.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3AN3,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3AN4,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3B0Q,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3B0R,X-ray,2.15 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3B1M,X-ray,1.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3B3K,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3BC5,X-ray,2.27 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3CDP,X-ray,2.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3CDS,X-ray,2.65 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3CS8,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3CWD,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3D6D,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3DZU,X-ray,3.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3DZY,X-ray,3.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3E00,X-ray,3.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3ET0,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3ET3,X-ray,1.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3FEJ,X-ray,2.01 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3FUR,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3G9E,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3GBK,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3H0A,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3HO0,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3HOD,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3IA6,X-ray,2.31 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3K8S,X-ray,2.55 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3KMG,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3LMP,X-ray,1.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3NOA,X-ray,1.98 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3OSI,X-ray,2.70 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3OSW,X-ray,2.55 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3PBA,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3PO9,X-ray,2.35 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3PRG,X-ray,2.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3QT0,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3R5N,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3R8A,X-ray,2.41 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3R8I,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3S9S,X-ray,2.55 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3SZ1,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3T03,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3TY0,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3U9Q,X-ray,1.52 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3V9T,X-ray,1.65 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3V9V,X-ray,1.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3V9Y,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3VJH,X-ray,2.22 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3VJI,X-ray,2.61 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3VN2,X-ray,2.18 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3VSO,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3VSP,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3WJ4,X-ray,1.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3WJ5,X-ray,1.89 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3WMH,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3X1H,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,3X1I,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4A4V,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4A4W,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4CI5,X-ray,1.77 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4E4K,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4E4Q,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4EM9,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4EMA,X-ray,2.54 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4F9M,X-ray,1.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4FGY,X-ray,2.84 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4HEE,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4JAZ,X-ray,2.85 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4JL4,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4L96,X-ray,2.38 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4L98,X-ray,2.28 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4O8F,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4OJ4,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4PRG,X-ray,2.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4PVU,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4PWL,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4R06,X-ray,2.22 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4R2U,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4R6S,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4XLD,X-ray,2.45 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4XTA,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4XUH,X-ray,2.22 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4XUM,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4Y29,X-ray,1.98 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,4YT1,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5AZV,X-ray,2.70 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5DSH,X-ray,2.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5DV3,X-ray,2.75 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5DV6,X-ray,2.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5DV8,X-ray,2.75 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5DVC,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5DWL,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5F9B,X-ray,2.25 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5GTN,X-ray,1.85 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5GTO,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5GTP,X-ray,2.35 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5HZC,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5JI0,X-ray,1.98 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5LSG,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5TTO,X-ray,2.25 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5TWO,X-ray,1.93 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5U5L,X-ray,2.55 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5UGM,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5WQX,X-ray,2.29 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5WR0,X-ray,2.85 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5WR1,X-ray,2.34 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5Y2O,X-ray,1.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5Y2T,X-ray,1.70 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5YCN,X-ray,2.15 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5YCP,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5Z5S,X-ray,1.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,5Z6S,X-ray,1.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6AD9,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6AN1,X-ray,2.69 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6AUG,X-ray,2.73 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6AVI,X-ray,2.29 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6C1I,X-ray,2.26 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6C5Q,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6C5T,X-ray,2.75 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6D3E,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6D8X,X-ray,1.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6D94,X-ray,1.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6DBH,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6DCU,X-ray,2.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6DGL,X-ray,1.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6DGO,X-ray,3.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6DGP,X-ray,3.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6DGQ,X-ray,2.45 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6DGR,X-ray,2.15 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6DH9,X-ray,2.70 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6DHA,X-ray,1.88 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6E5A,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6ENQ,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6F2L,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6FZF,X-ray,1.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6FZG,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6FZJ,X-ray,2.01 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6FZP,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6FZY,X-ray,3.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6ICJ,X-ray,2.48 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6IJR,X-ray,2.85 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6IJS,X-ray,2.15 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6ILQ,X-ray,2.41 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6IZM,X-ray,1.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6IZN,X-ray,1.75 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6JEY,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6JF0,X-ray,3.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6JQ7,X-ray,2.55 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6K0T,X-ray,1.84 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6KTM,X-ray,2.70 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6KTN,X-ray,2.75 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6L89,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6L8B,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6MCZ,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6MD0,X-ray,1.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6MD1,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6MD2,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6MD4,X-ray,2.24 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6MS7,X-ray,1.43 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6O67,X-ray,2.52 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6O68,X-ray,2.78 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6ONI,X-ray,1.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6ONJ,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6PDZ,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6QJ5,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6T1S,X-ray,1.65 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6T1V,X-ray,2.21 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6T6B,X-ray,2.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6T9C,X-ray,1.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6TDC,X-ray,2.33 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6TSG,X-ray,2.98 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6VZL,X-ray,2.07 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6VZM,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6VZN,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6VZO,X-ray,2.27 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6Y3U,X-ray,2.62 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,6ZLY,X-ray,1.79 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7A7H,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7AHJ,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7AWC,X-ray,1.74 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7AWD,X-ray,1.93 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7CXE,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7CXF,X-ray,2.35 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7CXG,X-ray,1.88 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7CXH,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7CXI,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7CXJ,X-ray,2.65 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7CXK,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7CXL,X-ray,2.70 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7E0A,X-ray,1.77 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7E2O,X-ray,3.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7EFQ,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7JQG,X-ray,2.15 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7LOT,X-ray,2.29 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7P4E,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7QB1,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7RLE,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7SQA,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7SQB,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7WGO,X-ray,2.36 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7WGP,X-ray,2.53 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7WGQ,X-ray,2.43 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,7WOX,X-ray,3.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ADF,X-ray,2.13 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8AQM,X-ray,2.30 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8AQN,X-ray,1.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ATY,X-ray,1.90 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ATZ,X-ray,1.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B8W,X-ray,1.86 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B8X,X-ray,1.78 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B8Y,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B8Z,X-ray,2.22 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B90,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B91,X-ray,2.23 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B92,X-ray,1.66 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B93,X-ray,2.21 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B94,X-ray,1.55 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8B95,X-ray,1.72 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8BF1,X-ray,1.36 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8BF2,X-ray,2.18 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8BFF,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8C0C,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8CPH,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8CPI,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8CPJ,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8DK4,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8DKN,X-ray,1.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8DKV,X-ray,1.59 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8DSY,X-ray,2.95 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8DSZ,X-ray,2.50 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8FHE,X-ray,1.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8FHF,X-ray,2.10 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8FHG,X-ray,1.80 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8FKC,X-ray,1.42 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8FKD,X-ray,2.22 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8FKE,X-ray,2.02 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8FKF,X-ray,1.82 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8FKG,X-ray,2.12 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8HHP,X-ray,2.45 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8HHQ,X-ray,2.40 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8HUM,X-ray,2.29 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8HUP,X-ray,2.36 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8PBO,X-ray,1.85 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8REJ,X-ray,3.16 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8SC9,X-ray,1.85 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8U57,X-ray,2.00 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8WFE,X-ray,2.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ZFN,X-ray,2.54 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ZFO,X-ray,3.15 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ZFP,X-ray,2.48 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ZFQ,X-ray,2.49 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ZFR,X-ray,2.73 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ZFS,X-ray,2.56 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,8ZFT,X-ray,3.20 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,9CK0,X-ray,2.60 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,9CWN,X-ray,2.70 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,9F7W,X-ray,1.25 A,PPARG,Peroxisome proliferator-activated receptor gamma
+P37231,9F7X,X-ray,1.63 A,PPARG,Peroxisome proliferator-activated receptor gamma
+Q03181,1GWX,X-ray,2.50 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,1Y0S,X-ray,2.65 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2AWH,X-ray,2.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2B50,X-ray,2.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2BAW,X-ray,2.30 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2ENV,NMR,-,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2GWX,X-ray,2.30 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2J14,X-ray,2.80 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2Q5G,X-ray,2.70 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2XYJ,X-ray,2.30 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2XYW,X-ray,3.14 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2XYX,X-ray,2.70 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2ZNP,X-ray,3.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,2ZNQ,X-ray,2.65 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,3D5F,X-ray,2.20 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,3DY6,X-ray,2.90 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,3ET2,X-ray,2.24 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,3GWX,X-ray,2.40 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,3GZ9,X-ray,2.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,3OZ0,X-ray,3.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,3PEQ,X-ray,2.40 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,3SP9,X-ray,2.30 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,3TKM,X-ray,1.95 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3Q,X-ray,1.50 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3R,X-ray,1.95 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3S,X-ray,2.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3T,X-ray,1.70 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3U,X-ray,2.10 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3V,X-ray,1.84 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3W,X-ray,1.80 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3X,X-ray,2.10 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3Y,X-ray,1.90 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U3Z,X-ray,1.72 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U40,X-ray,2.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U41,X-ray,1.90 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U42,X-ray,1.70 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U43,X-ray,1.90 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U44,X-ray,2.15 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U45,X-ray,1.95 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5U46,X-ray,2.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5XMX,X-ray,2.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5Y7X,X-ray,1.70 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,5ZXI,X-ray,2.10 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,6A6P,X-ray,2.10 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,7F80,X-ray,2.80 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,7VWE,X-ray,3.00 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,7VWF,X-ray,1.90 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,7VWG,X-ray,2.20 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,7VWH,X-ray,2.10 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,7W0G,X-ray,2.44 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,7WGL,X-ray,2.09 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,7WGN,X-ray,1.81 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,8HF8,X-ray,2.11 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,8HUL,X-ray,2.46 A,PPARD,Peroxisome proliferator-activated receptor delta
+Q03181,8HUO,X-ray,2.67 A,PPARD,Peroxisome proliferator-activated receptor delta
+P19793,1BY4,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1DSZ,X-ray,1.70 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1FBY,X-ray,2.25 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1FM6,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1FM9,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1G1U,X-ray,2.50 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1G5Y,X-ray,2.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1K74,X-ray,2.30 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1MV9,X-ray,1.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1MVC,X-ray,1.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1MZN,X-ray,1.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1R0N,X-ray,2.60 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1RDT,X-ray,2.40 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1RXR,NMR,-,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1XLS,X-ray,2.96 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1XV9,X-ray,2.70 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1XVP,X-ray,2.60 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,1YNW,X-ray,3.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,2ACL,X-ray,2.80 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,2NLL,X-ray,1.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,2P1T,X-ray,1.80 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,2P1U,X-ray,2.20 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,2P1V,X-ray,2.20 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,2ZXZ,X-ray,3.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,2ZY0,X-ray,2.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3DZU,X-ray,3.20 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3DZY,X-ray,3.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3E00,X-ray,3.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3E94,X-ray,1.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3FAL,X-ray,2.36 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3FC6,X-ray,2.06 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3FUG,X-ray,2.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3H0A,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3KWY,X-ray,2.30 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3NSP,X-ray,2.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3NSQ,X-ray,2.60 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3OAP,X-ray,2.05 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3OZJ,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3PCU,X-ray,2.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3R29,X-ray,2.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3R2A,X-ray,3.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3R5M,X-ray,2.80 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,3UVV,X-ray,2.95 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4CN2,X-ray,2.07 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4CN3,X-ray,2.35 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4CN5,X-ray,2.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4CN7,X-ray,2.34 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4J5W,X-ray,2.80 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4J5X,X-ray,2.80 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4K4J,X-ray,2.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4K6I,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4M8E,X-ray,2.40 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4M8H,X-ray,2.20 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4N5G,X-ray,2.11 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4N8R,X-ray,2.03 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4NQA,X-ray,3.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4OC7,X-ray,2.50 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4POH,X-ray,2.30 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4POJ,X-ray,2.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4PP3,X-ray,2.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4PP5,X-ray,2.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4RFW,X-ray,2.40 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4RMC,X-ray,2.70 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4RMD,X-ray,1.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4RME,X-ray,2.30 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4ZO1,X-ray,3.22 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,4ZSH,X-ray,1.80 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5EC9,X-ray,2.30 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5JI0,X-ray,1.98 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5LYQ,X-ray,2.17 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5MJ5,X-ray,1.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5MK4,X-ray,2.00 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5MKJ,X-ray,2.50 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5MKU,X-ray,1.78 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5MMW,X-ray,2.70 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5TBP,X-ray,2.60 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5UAN,X-ray,3.51 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5Z12,X-ray,2.75 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,5ZQU,X-ray,2.60 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6A5Y,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6A5Z,X-ray,2.95 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6A60,X-ray,3.05 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6FBQ,X-ray,1.60 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6FBR,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6HN6,X-ray,2.71 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6JNO,X-ray,2.65 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6JNR,X-ray,2.30 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6L6K,X-ray,1.80 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6LB4,X-ray,1.50 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6LB5,X-ray,2.40 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6LB6,X-ray,2.40 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6SJM,X-ray,2.52 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6STI,X-ray,1.89 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6XWG,X-ray,2.40 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,6XWH,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,7A77,X-ray,1.50 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,7B88,X-ray,2.38 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,7B9O,X-ray,2.05 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,7BK4,X-ray,2.80 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,7CFO,X-ray,2.15 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,7NKE,X-ray,2.35 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,7UW2,X-ray,1.88 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,7UW4,X-ray,2.10 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,8HBM,X-ray,3.30 A,RXRA,Retinoic acid receptor RXR-alpha
+P19793,8PP0,X-ray,1.90 A,RXRA,Retinoic acid receptor RXR-alpha
+P28702,1H9U,X-ray,2.70 A,RXRB,Retinoic acid receptor RXR-beta
+P28702,1UHL,X-ray,2.90 A,RXRB,Retinoic acid receptor RXR-beta
+P28702,5HJP,X-ray,2.60 A,RXRB,Retinoic acid receptor RXR-beta
+P28702,5I4V,X-ray,2.61 A,RXRB,Retinoic acid receptor RXR-beta
+P28702,5KYA,X-ray,2.60 A,RXRB,Retinoic acid receptor RXR-beta
+P28702,5KYJ,X-ray,2.80 A,RXRB,Retinoic acid receptor RXR-beta
+P28702,7A78,X-ray,1.72 A,RXRB,Retinoic acid receptor RXR-beta
+P48443,2GL8,X-ray,2.40 A,RXRG,Retinoic acid receptor RXR-gamma
+P48443,7A79,X-ray,2.05 A,RXRG,Retinoic acid receptor RXR-gamma
+P10827,1NAV,X-ray,2.50 A,THRA,Thyroid hormone receptor alpha
+P10827,2H77,X-ray,2.33 A,THRA,Thyroid hormone receptor alpha
+P10827,2H79,X-ray,1.87 A,THRA,Thyroid hormone receptor alpha
+P10827,3HZF,X-ray,2.50 A,THRA,Thyroid hormone receptor alpha
+P10827,3ILZ,X-ray,1.85 A,THRA,Thyroid hormone receptor alpha
+P10827,3JZB,X-ray,2.01 A,THRA,Thyroid hormone receptor alpha
+P10827,4LNW,X-ray,1.90 A,THRA,Thyroid hormone receptor alpha
+P10827,4LNX,X-ray,2.05 A,THRA,Thyroid hormone receptor alpha
+P10827,7QDT,X-ray,3.00 A,THRA,Thyroid hormone receptor alpha
+P10827,8RQO,X-ray,2.74 A,THRA,Thyroid hormone receptor alpha
+P10828,1BSX,X-ray,3.70 A,THRB,Thyroid hormone receptor beta
+P10828,1N46,X-ray,2.20 A,THRB,Thyroid hormone receptor beta
+P10828,1NAX,X-ray,2.70 A,THRB,Thyroid hormone receptor beta
+P10828,1NQ0,X-ray,2.40 A,THRB,Thyroid hormone receptor beta
+P10828,1NQ1,X-ray,2.90 A,THRB,Thyroid hormone receptor beta
+P10828,1NQ2,X-ray,2.40 A,THRB,Thyroid hormone receptor beta
+P10828,1NUO,X-ray,3.10 A,THRB,Thyroid hormone receptor beta
+P10828,1Q4X,X-ray,2.80 A,THRB,Thyroid hormone receptor beta
+P10828,1R6G,X-ray,3.00 A,THRB,Thyroid hormone receptor beta
+P10828,1XZX,X-ray,2.50 A,THRB,Thyroid hormone receptor beta
+P10828,1Y0X,X-ray,3.10 A,THRB,Thyroid hormone receptor beta
+P10828,2J4A,X-ray,2.20 A,THRB,Thyroid hormone receptor beta
+P10828,2NLL,X-ray,1.90 A,THRB,Thyroid hormone receptor beta
+P10828,2PIN,X-ray,2.30 A,THRB,Thyroid hormone receptor beta
+P10828,3D57,X-ray,2.20 A,THRB,Thyroid hormone receptor beta
+P10828,3GWS,X-ray,2.20 A,THRB,Thyroid hormone receptor beta
+P10828,3IMY,X-ray,2.55 A,THRB,Thyroid hormone receptor beta
+P10828,3JZC,X-ray,2.50 A,THRB,Thyroid hormone receptor beta
+P10828,4ZO1,X-ray,3.22 A,THRB,Thyroid hormone receptor beta
+P10828,6KKB,X-ray,1.70 A,THRB,Thyroid hormone receptor beta
+P10828,6KKE,X-ray,2.58 A,THRB,Thyroid hormone receptor beta
+P10828,6KNU,X-ray,2.70 A,THRB,Thyroid hormone receptor beta
+P10828,6KNV,X-ray,2.80 A,THRB,Thyroid hormone receptor beta
+P10828,6KNW,X-ray,2.67 A,THRB,Thyroid hormone receptor beta
+P10828,7WLX,X-ray,2.39 A,THRB,Thyroid hormone receptor beta
+P10828,7WMG,X-ray,2.93 A,THRB,Thyroid hormone receptor beta
+P10828,7WMH,X-ray,1.97 A,THRB,Thyroid hormone receptor beta
+P10828,7WMJ,X-ray,2.81 A,THRB,Thyroid hormone receptor beta
+P10828,7WML,X-ray,2.67 A,THRB,Thyroid hormone receptor beta
+P10828,7WMN,X-ray,2.57 A,THRB,Thyroid hormone receptor beta
+P10828,7WMO,X-ray,2.56 A,THRB,Thyroid hormone receptor beta
+P10828,8RQN,X-ray,2.88 A,THRB,Thyroid hormone receptor beta
+P10276,1DKF,X-ray,2.50 A,RARA,Retinoic acid receptor alpha
+P10276,1DSZ,X-ray,1.70 A,RARA,Retinoic acid receptor alpha
+P10276,3A9E,X-ray,2.75 A,RARA,Retinoic acid receptor alpha
+P10276,3KMR,X-ray,1.80 A,RARA,Retinoic acid receptor alpha
+P10276,3KMZ,X-ray,2.10 A,RARA,Retinoic acid receptor alpha
+P10276,4DQM,X-ray,2.75 A,RARA,Retinoic acid receptor alpha
+P10276,5K13,X-ray,1.85 A,RARA,Retinoic acid receptor alpha
+P10276,6XWG,X-ray,2.40 A,RARA,Retinoic acid receptor alpha
+P10276,7AOS,X-ray,2.55 A,RARA,Retinoic acid receptor alpha
+P10276,7APO,X-ray,2.40 A,RARA,Retinoic acid receptor alpha
+P10276,7QAA,X-ray,2.76 A,RARA,Retinoic acid receptor alpha
+P10276,7WQQ,X-ray,1.90 A,RARA,Retinoic acid receptor alpha
+P10276,9GFE,X-ray,1.58 A,RARA,Retinoic acid receptor alpha
+P10276,9GFI,X-ray,2.10 A,RARA,Retinoic acid receptor alpha
+P10826,1HRA,NMR,-,RARB,Retinoic acid receptor beta
+P10826,1XAP,X-ray,2.10 A,RARB,Retinoic acid receptor beta
+P10826,4DM6,X-ray,1.90 A,RARB,Retinoic acid receptor beta
+P10826,4DM8,X-ray,2.30 A,RARB,Retinoic acid receptor beta
+P10826,4JYG,X-ray,2.35 A,RARB,Retinoic acid receptor beta
+P10826,4JYH,X-ray,2.60 A,RARB,Retinoic acid receptor beta
+P10826,4JYI,X-ray,1.90 A,RARB,Retinoic acid receptor beta
+P10826,5UAN,X-ray,3.51 A,RARB,Retinoic acid receptor beta
+P10826,6SSQ,X-ray,2.30 A,RARB,Retinoic acid receptor beta
+P13631,1EXA,X-ray,1.59 A,RARG,Retinoic acid receptor gamma
+P13631,1EXX,X-ray,1.67 A,RARG,Retinoic acid receptor gamma
+P13631,1FCX,X-ray,1.47 A,RARG,Retinoic acid receptor gamma
+P13631,1FCY,X-ray,1.30 A,RARG,Retinoic acid receptor gamma
+P13631,1FCZ,X-ray,1.38 A,RARG,Retinoic acid receptor gamma
+P13631,1FD0,X-ray,1.38 A,RARG,Retinoic acid receptor gamma
+P13631,2LBD,X-ray,2.06 A,RARG,Retinoic acid receptor gamma
+P13631,3LBD,X-ray,2.40 A,RARG,Retinoic acid receptor gamma
+P13631,4LBD,X-ray,2.50 A,RARG,Retinoic acid receptor gamma
+P13631,5M24,X-ray,1.69 A,RARG,Retinoic acid receptor gamma
+P13631,6FX0,X-ray,1.90 A,RARG,Retinoic acid receptor gamma
+P11473,1DB1,X-ray,1.80 A,VDR,Vitamin D3 receptor
+P11473,1IE8,X-ray,1.52 A,VDR,Vitamin D3 receptor
+P11473,1IE9,X-ray,1.40 A,VDR,Vitamin D3 receptor
+P11473,1KB2,X-ray,2.70 A,VDR,Vitamin D3 receptor
+P11473,1KB4,X-ray,2.80 A,VDR,Vitamin D3 receptor
+P11473,1KB6,X-ray,2.70 A,VDR,Vitamin D3 receptor
+P11473,1S0Z,X-ray,2.50 A,VDR,Vitamin D3 receptor
+P11473,1S19,X-ray,2.10 A,VDR,Vitamin D3 receptor
+P11473,1TXI,X-ray,1.90 A,VDR,Vitamin D3 receptor
+P11473,1YNW,X-ray,3.00 A,VDR,Vitamin D3 receptor
+P11473,2HAM,X-ray,1.90 A,VDR,Vitamin D3 receptor
+P11473,2HAR,X-ray,1.90 A,VDR,Vitamin D3 receptor
+P11473,2HAS,X-ray,1.96 A,VDR,Vitamin D3 receptor
+P11473,2HB7,X-ray,1.80 A,VDR,Vitamin D3 receptor
+P11473,2HB8,X-ray,2.00 A,VDR,Vitamin D3 receptor
+P11473,3A2I,X-ray,3.27 A,VDR,Vitamin D3 receptor
+P11473,3A2J,X-ray,2.70 A,VDR,Vitamin D3 receptor
+P11473,3A3Z,X-ray,1.72 A,VDR,Vitamin D3 receptor
+P11473,3A40,X-ray,1.45 A,VDR,Vitamin D3 receptor
+P11473,3A78,X-ray,1.90 A,VDR,Vitamin D3 receptor
+P11473,3AUQ,X-ray,2.64 A,VDR,Vitamin D3 receptor
+P11473,3AUR,X-ray,2.21 A,VDR,Vitamin D3 receptor
+P11473,3AX8,X-ray,2.60 A,VDR,Vitamin D3 receptor
+P11473,3AZ1,X-ray,1.50 A,VDR,Vitamin D3 receptor
+P11473,3AZ2,X-ray,1.69 A,VDR,Vitamin D3 receptor
+P11473,3AZ3,X-ray,1.36 A,VDR,Vitamin D3 receptor
+P11473,3B0T,X-ray,1.30 A,VDR,Vitamin D3 receptor
+P11473,3CS4,X-ray,2.00 A,VDR,Vitamin D3 receptor
+P11473,3CS6,X-ray,1.80 A,VDR,Vitamin D3 receptor
+P11473,3KPZ,X-ray,1.90 A,VDR,Vitamin D3 receptor
+P11473,3M7R,X-ray,1.80 A,VDR,Vitamin D3 receptor
+P11473,3OGT,X-ray,1.75 A,VDR,Vitamin D3 receptor
+P11473,3P8X,X-ray,1.70 A,VDR,Vitamin D3 receptor
+P11473,3TKC,X-ray,1.75 A,VDR,Vitamin D3 receptor
+P11473,3VHW,X-ray,2.43 A,VDR,Vitamin D3 receptor
+P11473,3W0A,X-ray,1.80 A,VDR,Vitamin D3 receptor
+P11473,3W0C,X-ray,1.90 A,VDR,Vitamin D3 receptor
+P11473,3W0Y,X-ray,1.98 A,VDR,Vitamin D3 receptor
+P11473,3WGP,X-ray,2.00 A,VDR,Vitamin D3 receptor
+P11473,3WWR,X-ray,3.18 A,VDR,Vitamin D3 receptor
+P11473,3X31,X-ray,2.11 A,VDR,Vitamin D3 receptor
+P11473,3X36,X-ray,1.93 A,VDR,Vitamin D3 receptor
+P11473,4G2I,X-ray,1.80 A,VDR,Vitamin D3 receptor
+P11473,4ITE,X-ray,2.49 A,VDR,Vitamin D3 receptor
+P11473,4ITF,X-ray,2.84 A,VDR,Vitamin D3 receptor
+P11473,5GT4,X-ray,1.83 A,VDR,Vitamin D3 receptor
+P11473,5V39,X-ray,2.20 A,VDR,Vitamin D3 receptor
+P11473,5YSY,X-ray,2.00 A,VDR,Vitamin D3 receptor
+P11473,5YT2,X-ray,2.00 A,VDR,Vitamin D3 receptor
+P11473,7QPP,X-ray,1.52 A,VDR,Vitamin D3 receptor
+P11473,8IQN,X-ray,1.64 A,VDR,Vitamin D3 receptor
+P11473,8IQT,X-ray,1.75 A,VDR,Vitamin D3 receptor
+Q96RI1,1OSH,X-ray,1.80 A,NR1H4,Bile acid receptor
+Q96RI1,3BEJ,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,3DCT,X-ray,2.50 A,NR1H4,Bile acid receptor
+Q96RI1,3DCU,X-ray,2.95 A,NR1H4,Bile acid receptor
+Q96RI1,3FLI,X-ray,2.00 A,NR1H4,Bile acid receptor
+Q96RI1,3FXV,X-ray,2.26 A,NR1H4,Bile acid receptor
+Q96RI1,3GD2,X-ray,3.20 A,NR1H4,Bile acid receptor
+Q96RI1,3HC5,X-ray,2.60 A,NR1H4,Bile acid receptor
+Q96RI1,3HC6,X-ray,3.20 A,NR1H4,Bile acid receptor
+Q96RI1,3L1B,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,3OKH,X-ray,2.50 A,NR1H4,Bile acid receptor
+Q96RI1,3OKI,X-ray,2.00 A,NR1H4,Bile acid receptor
+Q96RI1,3OLF,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,3OMK,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,3OMM,X-ray,2.10 A,NR1H4,Bile acid receptor
+Q96RI1,3OOF,X-ray,2.29 A,NR1H4,Bile acid receptor
+Q96RI1,3OOK,X-ray,2.29 A,NR1H4,Bile acid receptor
+Q96RI1,3P88,X-ray,2.95 A,NR1H4,Bile acid receptor
+Q96RI1,3P89,X-ray,2.30 A,NR1H4,Bile acid receptor
+Q96RI1,3RUT,X-ray,3.00 A,NR1H4,Bile acid receptor
+Q96RI1,3RUU,X-ray,2.50 A,NR1H4,Bile acid receptor
+Q96RI1,3RVF,X-ray,3.10 A,NR1H4,Bile acid receptor
+Q96RI1,4OIV,X-ray,1.70 A,NR1H4,Bile acid receptor
+Q96RI1,4QE8,X-ray,2.62 A,NR1H4,Bile acid receptor
+Q96RI1,4WVD,X-ray,2.90 A,NR1H4,Bile acid receptor
+Q96RI1,5IAW,X-ray,2.58 A,NR1H4,Bile acid receptor
+Q96RI1,5ICK,X-ray,2.47 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0I,X-ray,1.70 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0J,X-ray,2.00 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0K,X-ray,1.80 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0L,X-ray,2.50 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0M,X-ray,2.20 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0N,X-ray,2.40 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0O,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0P,X-ray,1.80 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0Q,X-ray,2.60 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0R,X-ray,1.91 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0S,X-ray,2.50 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0T,X-ray,2.14 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0U,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0V,X-ray,1.87 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0W,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0X,X-ray,2.26 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0Y,X-ray,2.20 A,NR1H4,Bile acid receptor
+Q96RI1,5Q0Z,X-ray,2.26 A,NR1H4,Bile acid receptor
+Q96RI1,5Q10,X-ray,2.20 A,NR1H4,Bile acid receptor
+Q96RI1,5Q11,X-ray,2.20 A,NR1H4,Bile acid receptor
+Q96RI1,5Q12,X-ray,2.00 A,NR1H4,Bile acid receptor
+Q96RI1,5Q13,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,5Q14,X-ray,1.85 A,NR1H4,Bile acid receptor
+Q96RI1,5Q15,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,5Q16,X-ray,2.00 A,NR1H4,Bile acid receptor
+Q96RI1,5Q17,X-ray,2.10 A,NR1H4,Bile acid receptor
+Q96RI1,5Q18,X-ray,1.90 A,NR1H4,Bile acid receptor
+Q96RI1,5Q19,X-ray,1.98 A,NR1H4,Bile acid receptor
+Q96RI1,5Q1A,X-ray,2.00 A,NR1H4,Bile acid receptor
+Q96RI1,5Q1B,X-ray,2.30 A,NR1H4,Bile acid receptor
+Q96RI1,5Q1C,X-ray,2.30 A,NR1H4,Bile acid receptor
+Q96RI1,5Q1D,X-ray,1.89 A,NR1H4,Bile acid receptor
+Q96RI1,5Q1E,X-ray,1.85 A,NR1H4,Bile acid receptor
+Q96RI1,5Q1F,X-ray,2.30 A,NR1H4,Bile acid receptor
+Q96RI1,5Q1G,X-ray,2.00 A,NR1H4,Bile acid receptor
+Q96RI1,5Q1H,X-ray,2.20 A,NR1H4,Bile acid receptor
+Q96RI1,5Q1I,X-ray,1.95 A,NR1H4,Bile acid receptor
+Q96RI1,5WZX,X-ray,2.95 A,NR1H4,Bile acid receptor
+Q96RI1,5Y1J,X-ray,2.00 A,NR1H4,Bile acid receptor
+Q96RI1,5Y44,X-ray,2.35 A,NR1H4,Bile acid receptor
+Q96RI1,5Y49,X-ray,2.40 A,NR1H4,Bile acid receptor
+Q96RI1,5YXB,X-ray,2.95 A,NR1H4,Bile acid receptor
+Q96RI1,5YXD,X-ray,2.98 A,NR1H4,Bile acid receptor
+Q96RI1,5YXJ,X-ray,2.62 A,NR1H4,Bile acid receptor
+Q96RI1,5YXL,X-ray,2.24 A,NR1H4,Bile acid receptor
+Q96RI1,5Z12,X-ray,2.75 A,NR1H4,Bile acid receptor
+Q96RI1,6A5W,X-ray,2.88 A,NR1H4,Bile acid receptor
+Q96RI1,6A5X,X-ray,2.60 A,NR1H4,Bile acid receptor
+Q96RI1,6A5Y,X-ray,2.10 A,NR1H4,Bile acid receptor
+Q96RI1,6A5Z,X-ray,2.95 A,NR1H4,Bile acid receptor
+Q96RI1,6A60,X-ray,3.05 A,NR1H4,Bile acid receptor
+Q96RI1,6HL0,X-ray,1.66 A,NR1H4,Bile acid receptor
+Q96RI1,6HL1,X-ray,1.60 A,NR1H4,Bile acid receptor
+Q96RI1,6ITM,X-ray,2.50 A,NR1H4,Bile acid receptor
+Q96RI1,7D42,X-ray,2.70 A,NR1H4,Bile acid receptor
+Q96RI1,7TRB,X-ray,2.15 A,NR1H4,Bile acid receptor
+Q96RI1,7VUE,X-ray,2.60 A,NR1H4,Bile acid receptor
+Q96RI1,8HBM,X-ray,3.30 A,NR1H4,Bile acid receptor
+Q96RI1,8HD3,X-ray,2.29 A,NR1H4,Bile acid receptor
+Q13133,1UHL,X-ray,2.90 A,NR1H3,Oxysterols receptor LXR-alpha
+Q13133,3IPQ,X-ray,2.00 A,NR1H3,Oxysterols receptor LXR-alpha
+Q13133,3IPS,X-ray,2.26 A,NR1H3,Oxysterols receptor LXR-alpha
+Q13133,3IPU,X-ray,2.40 A,NR1H3,Oxysterols receptor LXR-alpha
+Q13133,5AVI,X-ray,2.70 A,NR1H3,Oxysterols receptor LXR-alpha
+Q13133,5AVL,X-ray,2.80 A,NR1H3,Oxysterols receptor LXR-alpha
+Q13133,5HJS,X-ray,1.72 A,NR1H3,Oxysterols receptor LXR-alpha
+P55055,1P8D,X-ray,2.80 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,1PQ6,X-ray,2.40 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,1PQ9,X-ray,2.10 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,1PQC,X-ray,2.80 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,1UPV,X-ray,2.10 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,1UPW,X-ray,2.40 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,3KFC,X-ray,2.40 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,3L0E,X-ray,2.30 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,4DK7,X-ray,2.45 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,4DK8,X-ray,2.75 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,4NQA,X-ray,3.10 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,4RAK,X-ray,2.04 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,5HJP,X-ray,2.60 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,5I4V,X-ray,2.61 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,5JY3,X-ray,2.40 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,5KYA,X-ray,2.60 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,5KYJ,X-ray,2.80 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,6JIO,X-ray,2.60 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,6K9G,X-ray,2.80 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,6K9H,X-ray,2.50 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,6K9M,X-ray,2.90 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,6S4N,X-ray,1.90 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,6S4T,X-ray,2.00 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,6S4U,X-ray,2.81 A,NR1H2,Oxysterols receptor LXR-beta
+P55055,6S5K,X-ray,1.60 A,NR1H2,Oxysterols receptor LXR-beta
+P35398,1N83,X-ray,1.63 A,RORA,Nuclear receptor ROR-alpha
+P35398,1S0X,X-ray,2.20 A,RORA,Nuclear receptor ROR-alpha
+P35398,4S15,X-ray,1.90 A,RORA,Nuclear receptor ROR-alpha
+P51449,3B0W,X-ray,2.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,3KYT,X-ray,2.35 A,RORC,Nuclear receptor ROR-gamma
+P51449,3L0J,X-ray,2.40 A,RORC,Nuclear receptor ROR-gamma
+P51449,3L0L,X-ray,1.74 A,RORC,Nuclear receptor ROR-gamma
+P51449,4NB6,X-ray,2.85 A,RORC,Nuclear receptor ROR-gamma
+P51449,4NIE,X-ray,2.01 A,RORC,Nuclear receptor ROR-gamma
+P51449,4QM0,X-ray,2.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,4S14,X-ray,3.54 A,RORC,Nuclear receptor ROR-gamma
+P51449,4WLB,X-ray,1.70 A,RORC,Nuclear receptor ROR-gamma
+P51449,4WPF,X-ray,2.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,4WQP,X-ray,1.99 A,RORC,Nuclear receptor ROR-gamma
+P51449,4XT9,X-ray,2.25 A,RORC,Nuclear receptor ROR-gamma
+P51449,4YMQ,X-ray,2.00 A,RORC,Nuclear receptor ROR-gamma
+P51449,4YPQ,X-ray,2.32 A,RORC,Nuclear receptor ROR-gamma
+P51449,4ZJR,X-ray,2.70 A,RORC,Nuclear receptor ROR-gamma
+P51449,4ZJW,X-ray,2.50 A,RORC,Nuclear receptor ROR-gamma
+P51449,4ZOM,X-ray,2.27 A,RORC,Nuclear receptor ROR-gamma
+P51449,5APH,X-ray,1.54 A,RORC,Nuclear receptor ROR-gamma
+P51449,5APJ,X-ray,2.08 A,RORC,Nuclear receptor ROR-gamma
+P51449,5APK,X-ray,2.10 A,RORC,Nuclear receptor ROR-gamma
+P51449,5AYG,X-ray,2.60 A,RORC,Nuclear receptor ROR-gamma
+P51449,5C4O,X-ray,2.24 A,RORC,Nuclear receptor ROR-gamma
+P51449,5C4S,X-ray,2.23 A,RORC,Nuclear receptor ROR-gamma
+P51449,5C4T,X-ray,1.77 A,RORC,Nuclear receptor ROR-gamma
+P51449,5C4U,X-ray,2.08 A,RORC,Nuclear receptor ROR-gamma
+P51449,5EJV,X-ray,2.58 A,RORC,Nuclear receptor ROR-gamma
+P51449,5ETH,X-ray,2.80 A,RORC,Nuclear receptor ROR-gamma
+P51449,5G42,X-ray,1.72 A,RORC,Nuclear receptor ROR-gamma
+P51449,5G43,X-ray,2.58 A,RORC,Nuclear receptor ROR-gamma
+P51449,5G44,X-ray,1.84 A,RORC,Nuclear receptor ROR-gamma
+P51449,5G45,X-ray,2.07 A,RORC,Nuclear receptor ROR-gamma
+P51449,5G46,X-ray,1.76 A,RORC,Nuclear receptor ROR-gamma
+P51449,5IXK,X-ray,2.35 A,RORC,Nuclear receptor ROR-gamma
+P51449,5IZ0,X-ray,2.63 A,RORC,Nuclear receptor ROR-gamma
+P51449,5K38,X-ray,2.05 A,RORC,Nuclear receptor ROR-gamma
+P51449,5K3L,X-ray,2.75 A,RORC,Nuclear receptor ROR-gamma
+P51449,5K3M,X-ray,2.89 A,RORC,Nuclear receptor ROR-gamma
+P51449,5K3N,X-ray,2.67 A,RORC,Nuclear receptor ROR-gamma
+P51449,5K6E,X-ray,2.80 A,RORC,Nuclear receptor ROR-gamma
+P51449,5K74,X-ray,2.75 A,RORC,Nuclear receptor ROR-gamma
+P51449,5LWP,X-ray,2.40 A,RORC,Nuclear receptor ROR-gamma
+P51449,5M96,X-ray,1.77 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NI5,X-ray,2.30 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NI7,X-ray,2.45 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NI8,X-ray,1.94 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NIB,X-ray,1.82 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NTI,X-ray,2.40 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NTK,X-ray,1.90 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NTN,X-ray,1.90 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NTP,X-ray,1.70 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NTQ,X-ray,2.26 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NTW,X-ray,1.64 A,RORC,Nuclear receptor ROR-gamma
+P51449,5NU1,X-ray,1.85 A,RORC,Nuclear receptor ROR-gamma
+P51449,5UFO,X-ray,2.80 A,RORC,Nuclear receptor ROR-gamma
+P51449,5UFR,X-ray,2.07 A,RORC,Nuclear receptor ROR-gamma
+P51449,5UHI,X-ray,3.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,5VB3,X-ray,1.95 A,RORC,Nuclear receptor ROR-gamma
+P51449,5VB5,X-ray,2.23 A,RORC,Nuclear receptor ROR-gamma
+P51449,5VB6,X-ray,2.04 A,RORC,Nuclear receptor ROR-gamma
+P51449,5VB7,X-ray,2.33 A,RORC,Nuclear receptor ROR-gamma
+P51449,5VQK,X-ray,3.10 A,RORC,Nuclear receptor ROR-gamma
+P51449,5VQL,X-ray,2.70 A,RORC,Nuclear receptor ROR-gamma
+P51449,5W4R,X-ray,3.00 A,RORC,Nuclear receptor ROR-gamma
+P51449,5W4V,X-ray,2.65 A,RORC,Nuclear receptor ROR-gamma
+P51449,5X8Q,X-ray,2.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,5YP5,X-ray,2.65 A,RORC,Nuclear receptor ROR-gamma
+P51449,5YP6,X-ray,2.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,5ZA1,X-ray,2.52 A,RORC,Nuclear receptor ROR-gamma
+P51449,6A22,X-ray,2.55 A,RORC,Nuclear receptor ROR-gamma
+P51449,6B30,X-ray,2.69 A,RORC,Nuclear receptor ROR-gamma
+P51449,6B31,X-ray,3.18 A,RORC,Nuclear receptor ROR-gamma
+P51449,6B33,X-ray,2.48 A,RORC,Nuclear receptor ROR-gamma
+P51449,6BN6,X-ray,2.40 A,RORC,Nuclear receptor ROR-gamma
+P51449,6BR2,X-ray,3.18 A,RORC,Nuclear receptor ROR-gamma
+P51449,6BR3,X-ray,3.00 A,RORC,Nuclear receptor ROR-gamma
+P51449,6CN5,X-ray,2.30 A,RORC,Nuclear receptor ROR-gamma
+P51449,6CN6,X-ray,2.45 A,RORC,Nuclear receptor ROR-gamma
+P51449,6CVH,X-ray,3.50 A,RORC,Nuclear receptor ROR-gamma
+P51449,6E3E,X-ray,2.47 A,RORC,Nuclear receptor ROR-gamma
+P51449,6E3G,X-ray,2.10 A,RORC,Nuclear receptor ROR-gamma
+P51449,6ESN,X-ray,1.84 A,RORC,Nuclear receptor ROR-gamma
+P51449,6FGQ,X-ray,2.37 A,RORC,Nuclear receptor ROR-gamma
+P51449,6FZU,X-ray,1.80 A,RORC,Nuclear receptor ROR-gamma
+P51449,6G05,X-ray,1.90 A,RORC,Nuclear receptor ROR-gamma
+P51449,6G07,X-ray,1.66 A,RORC,Nuclear receptor ROR-gamma
+P51449,6IVX,X-ray,2.35 A,RORC,Nuclear receptor ROR-gamma
+P51449,6J1L,X-ray,2.30 A,RORC,Nuclear receptor ROR-gamma
+P51449,6J3N,X-ray,1.99 A,RORC,Nuclear receptor ROR-gamma
+P51449,6LO9,X-ray,1.86 A,RORC,Nuclear receptor ROR-gamma
+P51449,6LOA,X-ray,2.50 A,RORC,Nuclear receptor ROR-gamma
+P51449,6LOB,X-ray,2.40 A,RORC,Nuclear receptor ROR-gamma
+P51449,6LOC,X-ray,2.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,6NAD,X-ray,2.90 A,RORC,Nuclear receptor ROR-gamma
+P51449,6NWS,X-ray,2.44 A,RORC,Nuclear receptor ROR-gamma
+P51449,6NWT,X-ray,2.35 A,RORC,Nuclear receptor ROR-gamma
+P51449,6NWU,X-ray,3.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,6O3Z,X-ray,2.40 A,RORC,Nuclear receptor ROR-gamma
+P51449,6O98,X-ray,2.29 A,RORC,Nuclear receptor ROR-gamma
+P51449,6P9F,X-ray,2.80 A,RORC,Nuclear receptor ROR-gamma
+P51449,6Q2W,X-ray,1.99 A,RORC,Nuclear receptor ROR-gamma
+P51449,6Q6M,X-ray,2.35 A,RORC,Nuclear receptor ROR-gamma
+P51449,6Q6O,X-ray,2.30 A,RORC,Nuclear receptor ROR-gamma
+P51449,6Q7A,X-ray,2.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,6Q7H,X-ray,2.30 A,RORC,Nuclear receptor ROR-gamma
+P51449,6R7A,X-ray,2.13 A,RORC,Nuclear receptor ROR-gamma
+P51449,6R7J,X-ray,1.84 A,RORC,Nuclear receptor ROR-gamma
+P51449,6R7K,X-ray,1.54 A,RORC,Nuclear receptor ROR-gamma
+P51449,6SAL,X-ray,1.61 A,RORC,Nuclear receptor ROR-gamma
+P51449,6SLZ,X-ray,2.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T4G,X-ray,1.93 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T4I,X-ray,1.84 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T4J,X-ray,1.79 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T4K,X-ray,1.89 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T4T,X-ray,1.62 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T4U,X-ray,2.00 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T4W,X-ray,1.71 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T4X,X-ray,1.48 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T4Y,X-ray,1.95 A,RORC,Nuclear receptor ROR-gamma
+P51449,6T50,X-ray,1.87 A,RORC,Nuclear receptor ROR-gamma
+P51449,6TLM,X-ray,2.32 A,RORC,Nuclear receptor ROR-gamma
+P51449,6TLQ,X-ray,1.76 A,RORC,Nuclear receptor ROR-gamma
+P51449,6TLT,X-ray,2.11 A,RORC,Nuclear receptor ROR-gamma
+P51449,6U25,X-ray,2.61 A,RORC,Nuclear receptor ROR-gamma
+P51449,6UCG,X-ray,2.87 A,RORC,Nuclear receptor ROR-gamma
+P51449,6VQF,X-ray,2.00 A,RORC,Nuclear receptor ROR-gamma
+P51449,6VSW,X-ray,3.20 A,RORC,Nuclear receptor ROR-gamma
+P51449,6W9H,X-ray,2.00 A,RORC,Nuclear receptor ROR-gamma
+P51449,6W9I,X-ray,1.61 A,RORC,Nuclear receptor ROR-gamma
+P51449,6XAE,X-ray,2.26 A,RORC,Nuclear receptor ROR-gamma
+P51449,6XFV,X-ray,2.15 A,RORC,Nuclear receptor ROR-gamma
+P51449,7E3M,X-ray,2.80 A,RORC,Nuclear receptor ROR-gamma
+P51449,7JH2,X-ray,2.37 A,RORC,Nuclear receptor ROR-gamma
+P51449,7JTM,X-ray,2.43 A,RORC,Nuclear receptor ROR-gamma
+P51449,7JTW,X-ray,1.90 A,RORC,Nuclear receptor ROR-gamma
+P51449,7JYM,X-ray,3.05 A,RORC,Nuclear receptor ROR-gamma
+P51449,7KCO,X-ray,1.86 A,RORC,Nuclear receptor ROR-gamma
+P51449,7KQJ,X-ray,2.65 A,RORC,Nuclear receptor ROR-gamma
+P51449,7KXD,X-ray,1.62 A,RORC,Nuclear receptor ROR-gamma
+P51449,7KXE,X-ray,2.42 A,RORC,Nuclear receptor ROR-gamma
+P51449,7KXF,X-ray,2.14 A,RORC,Nuclear receptor ROR-gamma
+P51449,7LUK,X-ray,2.09 A,RORC,Nuclear receptor ROR-gamma
+P51449,7NEC,X-ray,1.95 A,RORC,Nuclear receptor ROR-gamma
+P51449,7NP5,X-ray,1.55 A,RORC,Nuclear receptor ROR-gamma
+P51449,7NP6,X-ray,1.84 A,RORC,Nuclear receptor ROR-gamma
+P51449,7NPC,X-ray,1.47 A,RORC,Nuclear receptor ROR-gamma
+P51449,7OFI,X-ray,1.95 A,RORC,Nuclear receptor ROR-gamma
+P51449,7OFK,X-ray,1.61 A,RORC,Nuclear receptor ROR-gamma
+P51449,7QP4,X-ray,2.30 A,RORC,Nuclear receptor ROR-gamma
+P51449,7W3P,X-ray,1.77 A,RORC,Nuclear receptor ROR-gamma
+P51449,7W3Q,X-ray,2.00 A,RORC,Nuclear receptor ROR-gamma
+P51449,7XQE,X-ray,2.57 A,RORC,Nuclear receptor ROR-gamma
+P51449,8FAV,X-ray,1.85 A,RORC,Nuclear receptor ROR-gamma
+P51449,8FB1,X-ray,2.18 A,RORC,Nuclear receptor ROR-gamma
+P51449,8FB2,X-ray,2.30 A,RORC,Nuclear receptor ROR-gamma
+P51449,8GXP,X-ray,2.45 A,RORC,Nuclear receptor ROR-gamma
+P51449,8X7E,X-ray,2.30 A,RORC,Nuclear receptor ROR-gamma
+P51449,8XU5,X-ray,3.50 A,RORC,Nuclear receptor ROR-gamma
+P20393,1A6Y,X-ray,2.30 A,NR1D1,Nuclear receptor subfamily 1 group D member 1
+P20393,1GA5,X-ray,2.40 A,NR1D1,Nuclear receptor subfamily 1 group D member 1
+P20393,1HLZ,X-ray,2.80 A,NR1D1,Nuclear receptor subfamily 1 group D member 1
+P20393,3N00,X-ray,2.60 A,NR1D1,Nuclear receptor subfamily 1 group D member 1
+P20393,8D8I,X-ray,2.50 A,NR1D1,Nuclear receptor subfamily 1 group D member 1
+Q14995,2V0V,X-ray,2.40 A,NR1D2,Nuclear receptor subfamily 1 group D member 2
+Q14995,2V7C,X-ray,2.40 A,NR1D2,Nuclear receptor subfamily 1 group D member 2
+Q14995,3CQV,X-ray,1.90 A,NR1D2,Nuclear receptor subfamily 1 group D member 2
+Q14995,4N73,X-ray,1.87 A,NR1D2,Nuclear receptor subfamily 1 group D member 2
+Q14995,6WMQ,X-ray,2.55 A,NR1D2,Nuclear receptor subfamily 1 group D member 2
+Q14995,6WMS,X-ray,2.00 A,NR1D2,Nuclear receptor subfamily 1 group D member 2
+P22736,2QW4,X-ray,2.80 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,3V3E,X-ray,2.06 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,3V3Q,X-ray,2.22 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4JGV,X-ray,3.01 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4KZI,X-ray,2.41 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4KZJ,X-ray,2.12 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4KZM,X-ray,2.30 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4RE8,X-ray,2.16 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4REE,X-ray,2.37 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4REF,X-ray,2.10 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4RZE,X-ray,2.49 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4RZF,X-ray,1.99 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4RZG,X-ray,2.70 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4WHF,X-ray,2.27 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,4WHG,X-ray,2.18 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,6KZ5,X-ray,4.45 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,6LC1,X-ray,3.12 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,8WUY,X-ray,2.60 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P22736,8Y7L,X-ray,2.68 A,NR4A1,Nuclear receptor subfamily 4immunitygroup A member 1
+P43354,1OVL,X-ray,2.20 A,NR4A2,Nuclear receptor subfamily 4 group A member 2
+P43354,5Y41,X-ray,2.05 A,NR4A2,Nuclear receptor subfamily 4 group A member 2
+P43354,5YD6,X-ray,2.34 A,NR4A2,Nuclear receptor subfamily 4 group A member 2
+P43354,6DDA,X-ray,3.20 A,NR4A2,Nuclear receptor subfamily 4 group A member 2
+P43354,6L6L,X-ray,2.78 A,NR4A2,Nuclear receptor subfamily 4 group A member 2
+P43354,6L6Q,X-ray,2.60 A,NR4A2,Nuclear receptor subfamily 4 group A member 2
+P43354,7WNH,X-ray,3.10 A,NR4A2,Nuclear receptor subfamily 4 group A member 2
+P43354,8CYO,X-ray,2.41 A,NR4A2,Nuclear receptor subfamily 4 group A member 2
+Q92570,8XTT,NMR,-,NR4A3,Nuclear receptor subfamily 4 group A member 3
+P41235,1PZL,X-ray,2.10 A,HNF4A,Hepatocyte nuclear factor 4-alpha
+P41235,3CBB,X-ray,2.00 A,HNF4A,Hepatocyte nuclear factor 4-alpha
+P41235,3FS1,X-ray,2.20 A,HNF4A,Hepatocyte nuclear factor 4-alpha
+P41235,4B7W,X-ray,4.00 A,HNF4A,Hepatocyte nuclear factor 4-alpha
+P41235,4IQR,X-ray,2.90 A,HNF4A,Hepatocyte nuclear factor 4-alpha
+P41235,6CHT,X-ray,3.17 A,HNF4A,Hepatocyte nuclear factor 4-alpha
+P41235,8C1L,X-ray,2.00 A,HNF4A,Hepatocyte nuclear factor 4-alpha
+Q14541,1LV2,X-ray,2.70 A,HNF4G,Hepatocyte nuclear factor 4-gamma
+P49116,3P0U,X-ray,3.00 A,NR2C2,Nuclear receptor subfamily 2 group C member 2
+P49116,7XV6,X-ray,2.30 A,NR2C2,Nuclear receptor subfamily 2 group C member 2
+P49116,7XV8,X-ray,3.20 A,NR2C2,Nuclear receptor subfamily 2 group C member 2
+P49116,7XV9,X-ray,1.60 A,NR2C2,Nuclear receptor subfamily 2 group C member 2
+P49116,7XVA,X-ray,1.86 A,NR2C2,Nuclear receptor subfamily 2 group C member 2
+Q9Y466,4XAJ,X-ray,3.55 A,NR2E1,Nuclear receptor subfamily 2 group E member 1
+Q9Y5X4,4LOG,X-ray,2.70 A,NR2E3,Photoreceptor-specific nuclear receptor
+P10589,2EBL,NMR,-,NR2F1,COUP transcription factor 1
+P24468,3CJW,X-ray,1.48 A,NR2F2,COUP transcription factor 2
+O75469,1ILG,X-ray,2.52 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,1ILH,X-ray,2.76 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,1M13,X-ray,2.15 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,1NRL,X-ray,2.00 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,1SKX,X-ray,2.80 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,2O9I,X-ray,2.80 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,2QNV,X-ray,2.80 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,3CTB,X-ray,2.00 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,3HVL,X-ray,2.10 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,3R8D,X-ray,2.80 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,4J5W,X-ray,2.80 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,4J5X,X-ray,2.80 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,4NY9,X-ray,2.80 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,4S0S,X-ray,2.80 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,4S0T,X-ray,3.14 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,4X1F,X-ray,2.00 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,4X1G,X-ray,2.25 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,4XAO,X-ray,2.58 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,4XHD,X-ray,2.40 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,5A86,X-ray,2.25 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,5X0R,X-ray,2.67 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,6BNS,X-ray,2.56 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,6DUP,X-ray,2.30 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,6HJ2,X-ray,2.28 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,6HTY,X-ray,2.22 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,6NX1,X-ray,2.27 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,6P2B,X-ray,2.30 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,6S41,X-ray,2.70 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,6TFI,X-ray,1.85 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,6XP9,X-ray,2.27 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AX8,X-ray,2.15 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AX9,X-ray,2.25 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXA,X-ray,2.26 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXB,X-ray,2.55 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXC,X-ray,2.05 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXD,X-ray,2.65 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXE,X-ray,1.90 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXF,X-ray,2.45 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXG,X-ray,2.70 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXH,X-ray,2.55 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXI,X-ray,2.15 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXJ,X-ray,2.30 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXK,X-ray,2.00 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7AXL,X-ray,2.50 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7N2A,X-ray,2.26 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7RIO,X-ray,2.48 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7RIU,X-ray,2.05 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7RIV,X-ray,2.20 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,7YFK,X-ray,2.10 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8CCT,X-ray,2.90 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8CF9,X-ray,2.00 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8CH8,X-ray,2.15 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8E3N,X-ray,2.25 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8EQZ,X-ray,2.37 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8F5Y,X-ray,2.15 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8FPE,X-ray,2.30 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SVN,X-ray,2.20 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SVO,X-ray,2.35 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SVP,X-ray,3.32 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SVQ,X-ray,2.75 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SVR,X-ray,2.92 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SVS,X-ray,2.68 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SVT,X-ray,2.39 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SVU,X-ray,2.89 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SVX,X-ray,2.14 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,8SZV,X-ray,2.20 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,9BEQ,X-ray,2.60 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,9FZG,X-ray,2.00 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,9FZH,X-ray,2.50 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,9FZI,X-ray,2.70 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+O75469,9FZJ,X-ray,1.60 A,NR1I2,Nuclear receptor subfamily 1 group I member 2
+Q14994,1XV9,X-ray,2.70 A,NR1I3,Nuclear receptor subfamily 1 group I member 3
+Q14994,1XVP,X-ray,2.60 A,NR1I3,Nuclear receptor subfamily 1 group I member 3
+Q13285,1YOW,X-ray,3.00 A,NR5A1,Steroidogenic factor 1
+Q13285,1ZDT,X-ray,2.10 A,NR5A1,Steroidogenic factor 1
+Q13285,4QJR,X-ray,2.40 A,NR5A1,Steroidogenic factor 1
+Q13285,4QK4,X-ray,2.81 A,NR5A1,Steroidogenic factor 1
+Q13285,7KHT,X-ray,2.50 A,NR5A1,Steroidogenic factor 1
+Q13285,8DAF,X-ray,2.59 A,NR5A1,Steroidogenic factor 1
+O00482,1YOK,X-ray,2.50 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,1YUC,X-ray,1.90 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,1ZDU,X-ray,2.50 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,2A66,X-ray,2.20 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,3PLZ,X-ray,1.75 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,3TX7,X-ray,2.76 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,4DOR,X-ray,1.90 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,4DOS,X-ray,2.00 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,4IS8,X-ray,2.78 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,4ONI,X-ray,1.80 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,4PLD,X-ray,1.75 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,4PLE,X-ray,1.75 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,4RWV,X-ray,1.86 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,5L0M,X-ray,2.20 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,5L11,X-ray,1.85 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,5SYZ,X-ray,1.93 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,5UNJ,X-ray,1.96 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,6OQX,X-ray,2.00 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,6OQY,X-ray,2.23 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,6OR1,X-ray,2.17 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,6VC2,X-ray,1.70 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,6VIF,X-ray,2.26 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,7JYD,X-ray,2.30 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,7JYE,X-ray,2.55 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,7TT8,X-ray,2.80 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,8F8M,X-ray,2.60 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+O00482,8PKI,EM,2.58 A,NR5A2,Nuclear receptor subfamily 5 group A member 2
+P51843,4RWV,X-ray,1.86 A,NR0B1,Nuclear receptor subfamily 0 group B member 1
+Q15466,1YUC,X-ray,1.90 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,2Q3Y,X-ray,2.40 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,2Z4J,X-ray,2.60 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,4DOR,X-ray,1.90 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,4ONI,X-ray,1.80 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,5UFS,X-ray,2.12 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,6W9M,X-ray,1.59 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,7YXC,X-ray,2.25 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,7YXD,X-ray,2.30 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,7YXN,X-ray,2.46 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,7YXO,X-ray,2.99 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,7YXP,X-ray,3.36 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+Q15466,7YXR,X-ray,2.50 A,NR0B2,Nuclear receptor subfamily 0 group B member 2
+P11474,1XB7,X-ray,2.50 A,ESRRA,Steroid hormone receptor ERR1
+P11474,2PJL,X-ray,2.30 A,ESRRA,Steroid hormone receptor ERR1
+P11474,3D24,X-ray,2.11 A,ESRRA,Steroid hormone receptor ERR1
+P11474,3K6P,X-ray,2.00 A,ESRRA,Steroid hormone receptor ERR1
+P11474,7E2E,X-ray,2.70 A,ESRRA,Steroid hormone receptor ERR1
+O95718,1LO1,NMR,-,ESRRB,Steroid hormone receptor ERR2
+O95718,6LIT,X-ray,2.00 A,ESRRB,Steroid hormone receptor ERR2
+O95718,6LN4,X-ray,2.61 A,ESRRB,Steroid hormone receptor ERR2
+P62508,1KV6,X-ray,2.70 A,ESRRG,Estrogen-related receptor gamma
+P62508,1TFC,X-ray,2.40 A,ESRRG,Estrogen-related receptor gamma
+P62508,1VJB,X-ray,3.20 A,ESRRG,Estrogen-related receptor gamma
+P62508,2E2R,X-ray,1.60 A,ESRRG,Estrogen-related receptor gamma
+P62508,2EWP,X-ray,2.30 A,ESRRG,Estrogen-related receptor gamma
+P62508,2GP7,X-ray,2.45 A,ESRRG,Estrogen-related receptor gamma
+P62508,2GPO,X-ray,1.95 A,ESRRG,Estrogen-related receptor gamma
+P62508,2GPP,X-ray,2.60 A,ESRRG,Estrogen-related receptor gamma
+P62508,2GPU,X-ray,1.70 A,ESRRG,Estrogen-related receptor gamma
+P62508,2GPV,X-ray,2.85 A,ESRRG,Estrogen-related receptor gamma
+P62508,2P7A,X-ray,2.30 A,ESRRG,Estrogen-related receptor gamma
+P62508,2P7G,X-ray,2.10 A,ESRRG,Estrogen-related receptor gamma
+P62508,2P7Z,X-ray,2.50 A,ESRRG,Estrogen-related receptor gamma
+P62508,2ZAS,X-ray,2.00 A,ESRRG,Estrogen-related receptor gamma
+P62508,2ZBS,X-ray,1.80 A,ESRRG,Estrogen-related receptor gamma
+P62508,2ZKC,X-ray,1.70 A,ESRRG,Estrogen-related receptor gamma
+P62508,5YSO,X-ray,2.50 A,ESRRG,Estrogen-related receptor gamma
+P62508,6A6K,X-ray,2.90 A,ESRRG,Estrogen-related receptor gamma
+P62508,6I61,X-ray,1.65 A,ESRRG,Estrogen-related receptor gamma
+P62508,6I62,X-ray,1.65 A,ESRRG,Estrogen-related receptor gamma
+P62508,6I63,X-ray,2.23 A,ESRRG,Estrogen-related receptor gamma
+P62508,6I64,X-ray,1.91 A,ESRRG,Estrogen-related receptor gamma
+P62508,6I65,X-ray,1.50 A,ESRRG,Estrogen-related receptor gamma
+P62508,6I66,X-ray,1.60 A,ESRRG,Estrogen-related receptor gamma
+P62508,6I67,X-ray,1.75 A,ESRRG,Estrogen-related receptor gamma
+P62508,6K3N,X-ray,1.97 A,ESRRG,Estrogen-related receptor gamma
+P62508,6KNR,X-ray,2.80 A,ESRRG,Estrogen-related receptor gamma
+P62508,6XXC,X-ray,1.30 A,ESRRG,Estrogen-related receptor gamma
+P62508,6XY5,X-ray,1.30 A,ESRRG,Estrogen-related receptor gamma
+P62508,6Y18,X-ray,1.30 A,ESRRG,Estrogen-related receptor gamma
+P62508,6Y1D,X-ray,1.38 A,ESRRG,Estrogen-related receptor gamma
+P62508,6Y3W,X-ray,1.34 A,ESRRG,Estrogen-related receptor gamma
+P62508,6Y58,X-ray,1.90 A,ESRRG,Estrogen-related receptor gamma
+P62508,8B4Q,X-ray,1.40 A,ESRRG,Estrogen-related receptor gamma
+P62508,8BJG,X-ray,1.40 A,ESRRG,Estrogen-related receptor gamma
+P62508,8BJN,X-ray,1.40 A,ESRRG,Estrogen-related receptor gamma
+P62508,8BM5,X-ray,1.40 A,ESRRG,Estrogen-related receptor gamma
+P62508,8IFO,X-ray,2.20 A,ESRRG,Estrogen-related receptor gamma
